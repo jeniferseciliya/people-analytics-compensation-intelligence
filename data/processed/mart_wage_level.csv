@@ -1,0 +1,181 @@
+pw_wage_level,filings,segment_key
+Level II,218383,all-roles__united-states
+Level III,110018,all-roles__united-states
+Level I,106806,all-roles__united-states
+Level IV,88794,all-roles__united-states
+Unknown,45234,all-roles__united-states
+Level II,21935,all-roles__bay-area
+Unknown,16086,all-roles__bay-area
+Level III,14824,all-roles__bay-area
+Level IV,13256,all-roles__bay-area
+Level I,8765,all-roles__bay-area
+Level II,10462,all-roles__california-other
+Level I,6374,all-roles__california-other
+Level III,6131,all-roles__california-other
+Level IV,5349,all-roles__california-other
+Unknown,2917,all-roles__california-other
+Level II,185986,all-roles__outside-california
+Level I,91667,all-roles__outside-california
+Level III,89063,all-roles__outside-california
+Level IV,70189,all-roles__outside-california
+Unknown,26231,all-roles__outside-california
+Level II,704,people-talent__united-states
+Level I,467,people-talent__united-states
+Level III,335,people-talent__united-states
+Level IV,289,people-talent__united-states
+Unknown,36,people-talent__united-states
+Level II,59,people-talent__bay-area
+Level III,46,people-talent__bay-area
+Level IV,45,people-talent__bay-area
+Level I,39,people-talent__bay-area
+Unknown,11,people-talent__bay-area
+Level II,67,people-talent__california-other
+Level I,55,people-talent__california-other
+Level III,19,people-talent__california-other
+Level IV,18,people-talent__california-other
+Unknown,2,people-talent__california-other
+Level II,578,people-talent__outside-california
+Level I,373,people-talent__outside-california
+Level III,270,people-talent__outside-california
+Level IV,226,people-talent__outside-california
+Unknown,23,people-talent__outside-california
+Level II,18375,data-analytics__united-states
+Level III,10209,data-analytics__united-states
+Level I,8940,data-analytics__united-states
+Level IV,7620,data-analytics__united-states
+Unknown,2588,data-analytics__united-states
+Level II,2144,data-analytics__bay-area
+Level III,1562,data-analytics__bay-area
+Level IV,1209,data-analytics__bay-area
+Unknown,1030,data-analytics__bay-area
+Level I,800,data-analytics__bay-area
+Level II,819,data-analytics__california-other
+Level I,597,data-analytics__california-other
+Level III,434,data-analytics__california-other
+Level IV,383,data-analytics__california-other
+Unknown,87,data-analytics__california-other
+Level II,15412,data-analytics__outside-california
+Level III,8213,data-analytics__outside-california
+Level I,7543,data-analytics__outside-california
+Level IV,6028,data-analytics__outside-california
+Unknown,1471,data-analytics__outside-california
+Level II,133164,software-it__united-states
+Level III,63614,software-it__united-states
+Level IV,49612,software-it__united-states
+Level I,34948,software-it__united-states
+Unknown,22181,software-it__united-states
+Level II,12810,software-it__bay-area
+Unknown,10483,software-it__bay-area
+Level III,7824,software-it__bay-area
+Level IV,6874,software-it__bay-area
+Level I,3982,software-it__bay-area
+Level II,4597,software-it__california-other
+Level III,2772,software-it__california-other
+Level IV,2431,software-it__california-other
+Level I,1458,software-it__california-other
+Unknown,878,software-it__california-other
+Level II,115757,software-it__outside-california
+Level III,53018,software-it__outside-california
+Level IV,40307,software-it__outside-california
+Level I,29508,software-it__outside-california
+Unknown,10820,software-it__outside-california
+Level II,8522,business-operations__united-states
+Level I,6384,business-operations__united-states
+Level IV,5490,business-operations__united-states
+Level III,5290,business-operations__united-states
+Unknown,671,business-operations__united-states
+Level II,919,business-operations__bay-area
+Level IV,853,business-operations__bay-area
+Level III,791,business-operations__bay-area
+Level I,576,business-operations__bay-area
+Unknown,203,business-operations__bay-area
+Level I,759,business-operations__california-other
+Level II,692,business-operations__california-other
+Level IV,407,business-operations__california-other
+Level III,394,business-operations__california-other
+Unknown,42,business-operations__california-other
+Level II,6911,business-operations__outside-california
+Level I,5049,business-operations__outside-california
+Level IV,4230,business-operations__outside-california
+Level III,4105,business-operations__outside-california
+Unknown,426,business-operations__outside-california
+Level II,9320,finance-risk__united-states
+Level I,5834,finance-risk__united-states
+Level III,4451,finance-risk__united-states
+Level IV,4175,finance-risk__united-states
+Unknown,812,finance-risk__united-states
+Level II,741,finance-risk__bay-area
+Level III,493,finance-risk__bay-area
+Level IV,481,finance-risk__bay-area
+Level I,437,finance-risk__bay-area
+Unknown,121,finance-risk__bay-area
+Level II,689,finance-risk__california-other
+Level I,546,finance-risk__california-other
+Level III,314,finance-risk__california-other
+Level IV,229,finance-risk__california-other
+Unknown,15,finance-risk__california-other
+Level II,7890,finance-risk__outside-california
+Level I,4851,finance-risk__outside-california
+Level III,3644,finance-risk__outside-california
+Level IV,3465,finance-risk__outside-california
+Unknown,676,finance-risk__outside-california
+Level II,17771,engineering__united-states
+Level I,12338,engineering__united-states
+Level III,11661,engineering__united-states
+Level IV,9447,engineering__united-states
+Unknown,4702,engineering__united-states
+Level II,2467,engineering__bay-area
+Level III,2436,engineering__bay-area
+Unknown,2378,engineering__bay-area
+Level IV,2296,engineering__bay-area
+Level I,1208,engineering__bay-area
+Level II,1636,engineering__california-other
+Level III,1182,engineering__california-other
+Level IV,899,engineering__california-other
+Level I,832,engineering__california-other
+Unknown,376,engineering__california-other
+Level II,13668,engineering__outside-california
+Level I,10298,engineering__outside-california
+Level III,8043,engineering__outside-california
+Level IV,6252,engineering__outside-california
+Unknown,1948,engineering__outside-california
+Level I,17605,science-health__united-states
+Level II,13180,science-health__united-states
+Unknown,6864,science-health__united-states
+Level III,5556,science-health__united-states
+Level IV,3937,science-health__united-states
+Level I,717,science-health__bay-area
+Level II,711,science-health__bay-area
+Unknown,516,science-health__bay-area
+Level III,365,science-health__bay-area
+Level IV,244,science-health__bay-area
+Level I,841,science-health__california-other
+Unknown,831,science-health__california-other
+Level II,719,science-health__california-other
+Level III,359,science-health__california-other
+Level IV,274,science-health__california-other
+Level I,16047,science-health__outside-california
+Level II,11750,science-health__outside-california
+Unknown,5517,science-health__outside-california
+Level III,4832,science-health__outside-california
+Level IV,3419,science-health__outside-california
+Level I,20290,other__united-states
+Level II,17347,other__united-states
+Level III,8902,other__united-states
+Level IV,8224,other__united-states
+Unknown,7380,other__united-states
+Level II,2084,other__bay-area
+Unknown,1344,other__bay-area
+Level III,1307,other__bay-area
+Level IV,1254,other__bay-area
+Level I,1006,other__bay-area
+Level I,1286,other__california-other
+Level II,1243,other__california-other
+Level IV,708,other__california-other
+Unknown,686,other__california-other
+Level III,657,other__california-other
+Level I,17998,other__outside-california
+Level II,14020,other__outside-california
+Level III,6938,other__outside-california
+Level IV,6262,other__outside-california
+Unknown,5350,other__outside-california

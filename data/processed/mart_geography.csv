@@ -1,0 +1,334 @@
+state,filings,positions,median_salary_floor,segment_key,city
+CA,108540,210930,156000.0,all-roles__united-states,
+TX,87811,129419,109886.0,all-roles__united-states,
+WA,35740,84631,156462.5,all-roles__united-states,
+NY,48907,84342,130000.0,all-roles__united-states,
+IL,24580,52236,106600.0,all-roles__united-states,
+NJ,28484,34177,121514.0,all-roles__united-states,
+NC,21759,29502,113100.0,all-roles__united-states,
+MA,20907,28608,120000.0,all-roles__united-states,
+GA,21794,26963,108000.0,all-roles__united-states,
+FL,19403,23903,101300.0,all-roles__united-states,
+VA,15331,22688,115000.0,all-roles__united-states,
+PA,15579,20147,103709.0,all-roles__united-states,
+,7484,53185,173082.5,all-roles__bay-area,SANTA CLARA
+,10965,20091,168352.0,all-roles__bay-area,SAN JOSE
+,10578,19649,172932.0,all-roles__bay-area,SUNNYVALE
+,11782,16572,175000.0,all-roles__bay-area,SAN FRANCISCO
+,6479,10318,186000.0,all-roles__bay-area,MOUNTAIN VIEW
+,3758,7748,179879.0,all-roles__bay-area,CUPERTINO
+,3755,6651,193000.0,all-roles__bay-area,MENLO PARK
+,3535,4983,180000.0,all-roles__bay-area,PALO ALTO
+,1173,4606,151730.02,all-roles__bay-area,MILPITAS
+,2788,3562,146485.56,all-roles__bay-area,FREMONT
+,1333,2305,147270.48,all-roles__bay-area,PLEASANTON
+,944,2287,155605.0,all-roles__bay-area,FOSTER CITY
+CA,32585,44078,120000.0,all-roles__california-other,
+TX,87811,129419,109886.0,all-roles__outside-california,
+WA,35740,84631,156462.5,all-roles__outside-california,
+NY,48907,84342,130000.0,all-roles__outside-california,
+IL,24580,52236,106600.0,all-roles__outside-california,
+NJ,28484,34177,121514.0,all-roles__outside-california,
+NC,21759,29502,113100.0,all-roles__outside-california,
+MA,20907,28608,120000.0,all-roles__outside-california,
+GA,21794,26963,108000.0,all-roles__outside-california,
+FL,19403,23903,101300.0,all-roles__outside-california,
+VA,15331,22688,115000.0,all-roles__outside-california,
+PA,15579,20147,103709.0,all-roles__outside-california,
+MI,14413,17333,104000.0,all-roles__outside-california,
+CA,383,541,100000.0,people-talent__united-states,
+TX,266,357,84380.0,people-talent__united-states,
+WA,97,340,104000.0,people-talent__united-states,
+NY,273,325,110000.0,people-talent__united-states,
+NJ,170,185,74194.0,people-talent__united-states,
+VA,75,111,78145.6,people-talent__united-states,
+FL,96,105,74962.0,people-talent__united-states,
+MA,71,71,75712.0,people-talent__united-states,
+IL,58,58,72462.4,people-talent__united-states,
+GA,55,55,61547.0,people-talent__united-states,
+NC,44,44,77896.0,people-talent__united-states,
+CO,31,40,88000.0,people-talent__united-states,
+,42,74,126780.0,people-talent__bay-area,SAN JOSE
+,16,58,135797.5,people-talent__bay-area,SUNNYVALE
+,21,54,137342.0,people-talent__bay-area,SANTA CLARA
+,42,51,150550.0,people-talent__bay-area,SAN FRANCISCO
+,16,16,175250.0,people-talent__bay-area,MOUNTAIN VIEW
+,3,12,67205.0,people-talent__bay-area,OAKLAND
+,10,10,157000.0,people-talent__bay-area,PALO ALTO
+,9,9,90000.0,people-talent__bay-area,FREMONT
+,9,9,145000.0,people-talent__bay-area,MENLO PARK
+,8,8,163772.0,people-talent__bay-area,SAN MATEO
+,5,5,92321.0,people-talent__bay-area,BERKELEY
+,4,4,167544.0,people-talent__bay-area,SOUTH SAN FRANCISCO
+CA,175,208,68640.0,people-talent__california-other,
+TX,266,357,84380.0,people-talent__outside-california,
+WA,97,340,104000.0,people-talent__outside-california,
+NY,273,325,110000.0,people-talent__outside-california,
+NJ,170,185,74194.0,people-talent__outside-california,
+VA,75,111,78145.6,people-talent__outside-california,
+FL,96,105,74962.0,people-talent__outside-california,
+MA,71,71,75712.0,people-talent__outside-california,
+IL,58,58,72462.4,people-talent__outside-california,
+GA,55,55,61547.0,people-talent__outside-california,
+NC,44,44,77896.0,people-talent__outside-california,
+CO,31,40,88000.0,people-talent__outside-california,
+MD,27,37,68250.0,people-talent__outside-california,
+CA,9304,14571,152174.0,data-analytics__united-states,
+WA,4274,10818,147900.0,data-analytics__united-states,
+TX,6685,9553,105000.0,data-analytics__united-states,
+NY,5120,7437,140000.0,data-analytics__united-states,
+NJ,3004,3287,120000.0,data-analytics__united-states,
+IL,2349,2647,111966.0,data-analytics__united-states,
+MA,2159,2632,118000.0,data-analytics__united-states,
+VA,1688,2302,110739.0,data-analytics__united-states,
+GA,1760,2195,110000.0,data-analytics__united-states,
+NC,1534,2099,113000.0,data-analytics__united-states,
+FL,1340,1555,100000.0,data-analytics__united-states,
+PA,1220,1474,97999.98999999999,data-analytics__united-states,
+,1168,2245,170000.0,data-analytics__bay-area,SAN JOSE
+,1442,1852,165450.0,data-analytics__bay-area,SAN FRANCISCO
+,851,1413,162700.0,data-analytics__bay-area,SUNNYVALE
+,606,1301,174000.0,data-analytics__bay-area,MOUNTAIN VIEW
+,340,1183,150423.9,data-analytics__bay-area,SANTA CLARA
+,431,800,190000.0,data-analytics__bay-area,MENLO PARK
+,121,307,146078.0,data-analytics__bay-area,FOSTER CITY
+,274,304,160000.0,data-analytics__bay-area,PALO ALTO
+,178,283,176535.0,data-analytics__bay-area,CUPERTINO
+,206,206,140115.0,data-analytics__bay-area,FREMONT
+,122,154,163333.0,data-analytics__bay-area,REDWOOD CITY
+,148,148,164126.75,data-analytics__bay-area,SAN MATEO
+CA,2438,3220,113485.36,data-analytics__california-other,
+WA,4274,10818,147900.0,data-analytics__outside-california,
+TX,6685,9553,105000.0,data-analytics__outside-california,
+NY,5120,7437,140000.0,data-analytics__outside-california,
+NJ,3004,3287,120000.0,data-analytics__outside-california,
+IL,2349,2647,111966.0,data-analytics__outside-california,
+MA,2159,2632,118000.0,data-analytics__outside-california,
+VA,1688,2302,110739.0,data-analytics__outside-california,
+GA,1760,2195,110000.0,data-analytics__outside-california,
+NC,1534,2099,113000.0,data-analytics__outside-california,
+FL,1340,1555,100000.0,data-analytics__outside-california,
+PA,1220,1474,97999.98999999999,data-analytics__outside-california,
+UT,313,1238,92100.0,data-analytics__outside-california,
+CA,54683,110566,170000.01,software-it__united-states,
+TX,58890,84511,109977.5,software-it__united-states,
+WA,24200,56177,162060.0,software-it__united-states,
+NY,14439,26194,145900.0,software-it__united-states,
+NJ,17712,20560,123656.0,software-it__united-states,
+NC,14940,20542,115213.02,software-it__united-states,
+GA,14011,17381,109741.0,software-it__united-states,
+IL,12273,14330,110000.0,software-it__united-states,
+VA,9123,13780,122699.0,software-it__united-states,
+FL,9752,11824,108189.04000000001,software-it__united-states,
+PA,8358,11459,106184.0,software-it__united-states,
+MA,7620,10888,131082.0,software-it__united-states,
+,3835,28214,175000.0,software-it__bay-area,SANTA CLARA
+,7284,12238,175000.0,software-it__bay-area,SUNNYVALE
+,6054,10715,173000.0,software-it__bay-area,SAN JOSE
+,5735,8698,185987.31,software-it__bay-area,SAN FRANCISCO
+,4521,7320,186000.0,software-it__bay-area,MOUNTAIN VIEW
+,2672,4734,193000.0,software-it__bay-area,MENLO PARK
+,1872,3935,191016.0,software-it__bay-area,CUPERTINO
+,2008,3187,188500.0,software-it__bay-area,PALO ALTO
+,539,2069,164154.0,software-it__bay-area,MILPITAS
+,989,1881,150405.0,software-it__bay-area,PLEASANTON
+,65,1450,169825.0,software-it__bay-area,REDWOOD SHORES
+,1194,1290,155605.0,software-it__bay-area,FREMONT
+CA,12329,18393,130475.0,software-it__california-other,
+TX,58890,84511,109977.5,software-it__outside-california,
+WA,24200,56177,162060.0,software-it__outside-california,
+NY,14439,26194,145900.0,software-it__outside-california,
+NJ,17712,20560,123656.0,software-it__outside-california,
+NC,14940,20542,115213.02,software-it__outside-california,
+GA,14011,17381,109741.0,software-it__outside-california,
+IL,12273,14330,110000.0,software-it__outside-california,
+VA,9123,13780,122699.0,software-it__outside-california,
+FL,9752,11824,108189.04000000001,software-it__outside-california,
+PA,8358,11459,106184.0,software-it__outside-california,
+MA,7620,10888,131082.0,software-it__outside-california,
+OH,6640,7895,103000.0,software-it__outside-california,
+CA,6005,9731,126693.0,business-operations__united-states,
+NY,4600,5864,120000.0,business-operations__united-states,
+TX,3129,4754,100741.0,business-operations__united-states,
+WA,1486,4040,141100.0,business-operations__united-states,
+NJ,1732,2377,103708.8,business-operations__united-states,
+IL,1311,1878,102465.0,business-operations__united-states,
+FL,1353,1674,87526.0,business-operations__united-states,
+MA,1165,1600,110000.0,business-operations__united-states,
+GA,789,1197,92000.0,business-operations__united-states,
+PA,494,991,102034.0,business-operations__united-states,
+NC,534,911,105352.0,business-operations__united-states,
+VA,562,781,94950.0,business-operations__united-states,
+,980,1548,165000.0,business-operations__bay-area,SAN FRANCISCO
+,223,1083,160000.0,business-operations__bay-area,SANTA CLARA
+,480,688,159400.0,business-operations__bay-area,SAN JOSE
+,267,565,145000.0,business-operations__bay-area,SUNNYVALE
+,61,438,171309.6,business-operations__bay-area,REDWOOD CITY
+,231,317,179171.0,business-operations__bay-area,MOUNTAIN VIEW
+,161,239,151200.0,business-operations__bay-area,CUPERTINO
+,196,235,110000.0,business-operations__bay-area,FREMONT
+,45,222,140504.0,business-operations__bay-area,FOSTER CITY
+,141,204,131040.0,business-operations__bay-area,PALO ALTO
+,54,92,123449.0,business-operations__bay-area,MILPITAS
+,69,69,184462.0,business-operations__bay-area,MENLO PARK
+CA,2548,3459,91058.0,business-operations__california-other,
+NY,4600,5864,120000.0,business-operations__outside-california,
+TX,3129,4754,100741.0,business-operations__outside-california,
+WA,1486,4040,141100.0,business-operations__outside-california,
+NJ,1732,2377,103708.8,business-operations__outside-california,
+IL,1311,1878,102465.0,business-operations__outside-california,
+FL,1353,1674,87526.0,business-operations__outside-california,
+MA,1165,1600,110000.0,business-operations__outside-california,
+GA,789,1197,92000.0,business-operations__outside-california,
+PA,494,991,102034.0,business-operations__outside-california,
+NC,534,911,105352.0,business-operations__outside-california,
+VA,562,781,94950.0,business-operations__outside-california,
+OH,379,738,84000.0,business-operations__outside-california,
+NY,8041,12881,148200.0,finance-risk__united-states,
+TX,2148,6190,94300.0,finance-risk__united-states,
+CA,4291,5520,114500.0,finance-risk__united-states,
+UT,428,4119,76800.0,finance-risk__united-states,
+IL,1384,1546,108000.0,finance-risk__united-states,
+WA,687,1466,109310.0,finance-risk__united-states,
+NJ,1299,1350,122569.98,finance-risk__united-states,
+MA,1088,1174,105000.0,finance-risk__united-states,
+FL,930,968,95000.0,finance-risk__united-states,
+GA,677,920,87300.0,finance-risk__united-states,
+VA,560,774,99169.98,finance-risk__united-states,
+PA,392,430,90600.0,finance-risk__united-states,
+,993,1214,140000.0,finance-risk__bay-area,SAN FRANCISCO
+,421,577,123745.0,finance-risk__bay-area,SAN JOSE
+,124,394,129600.51000000001,finance-risk__bay-area,SANTA CLARA
+,102,243,126818.56,finance-risk__bay-area,SUNNYVALE
+,92,92,175000.0,finance-risk__bay-area,MENLO PARK
+,81,83,130000.0,finance-risk__bay-area,SAN MATEO
+,68,68,162500.0,finance-risk__bay-area,PALO ALTO
+,61,61,148500.0,finance-risk__bay-area,MOUNTAIN VIEW
+,26,50,132499.995,finance-risk__bay-area,MILPITAS
+,45,45,98000.0,finance-risk__bay-area,FREMONT
+,32,32,142740.0,finance-risk__bay-area,CUPERTINO
+,24,24,124457.51000000001,finance-risk__bay-area,OAKLAND
+CA,1948,2362,94203.0,finance-risk__california-other,
+NY,8041,12881,148200.0,finance-risk__outside-california,
+TX,2148,6190,94300.0,finance-risk__outside-california,
+UT,428,4119,76800.0,finance-risk__outside-california,
+IL,1384,1546,108000.0,finance-risk__outside-california,
+WA,687,1466,109310.0,finance-risk__outside-california,
+NJ,1299,1350,122569.98,finance-risk__outside-california,
+MA,1088,1174,105000.0,finance-risk__outside-california,
+FL,930,968,95000.0,finance-risk__outside-california,
+GA,677,920,87300.0,finance-risk__outside-california,
+VA,560,774,99169.98,finance-risk__outside-california,
+PA,392,430,90600.0,finance-risk__outside-california,
+CT,372,387,138000.0,finance-risk__outside-california,
+CA,15984,41888,147000.0,engineering__united-states,
+TX,6984,11147,110836.0,engineering__united-states,
+MI,3977,4024,105060.0,engineering__united-states,
+WA,1282,3246,127115.29000000001,engineering__united-states,
+NY,2558,2766,94619.0,engineering__united-states,
+MA,2077,2763,110000.0,engineering__united-states,
+OR,1430,2553,117083.0,engineering__united-states,
+IL,2199,2253,95000.0,engineering__united-states,
+NC,1390,1906,98983.2,engineering__united-states,
+AZ,1463,1777,101504.0,engineering__united-states,
+OH,1334,1471,89440.0,engineering__united-states,
+NJ,1315,1430,99154.0,engineering__united-states,
+,2179,16724,163925.0,engineering__bay-area,SANTA CLARA
+,1647,4177,153170.0,engineering__bay-area,SAN JOSE
+,1270,3463,167512.0,engineering__bay-area,SUNNYVALE
+,1155,2728,166962.0,engineering__bay-area,CUPERTINO
+,359,2010,149960.0,engineering__bay-area,MILPITAS
+,785,1400,143000.0,engineering__bay-area,FREMONT
+,641,860,187000.0,engineering__bay-area,MOUNTAIN VIEW
+,514,659,118582.0,engineering__bay-area,SAN FRANCISCO
+,536,626,165000.0,engineering__bay-area,PALO ALTO
+,261,309,142854.0,engineering__bay-area,NEWARK
+,159,264,155000.0,engineering__bay-area,MENLO PARK
+,126,144,155750.0,engineering__bay-area,FOSTER CITY
+CA,5079,7110,119434.0,engineering__california-other,
+TX,6984,11147,110836.0,engineering__outside-california,
+MI,3977,4024,105060.0,engineering__outside-california,
+WA,1282,3246,127115.29000000001,engineering__outside-california,
+NY,2558,2766,94619.0,engineering__outside-california,
+MA,2077,2763,110000.0,engineering__outside-california,
+OR,1430,2553,117083.0,engineering__outside-california,
+IL,2199,2253,95000.0,engineering__outside-california,
+NC,1390,1906,98983.2,engineering__outside-california,
+AZ,1463,1777,101504.0,engineering__outside-california,
+OH,1334,1471,89440.0,engineering__outside-california,
+NJ,1315,1430,99154.0,engineering__outside-california,
+FL,1386,1425,88837.0,engineering__outside-california,
+IL,2616,26621,78000.0,science-health__united-states,
+NY,5767,18727,85000.0,science-health__united-states,
+CA,5808,7313,99974.0,science-health__united-states,
+MA,4044,6377,94000.0,science-health__united-states,
+MD,1598,4909,91270.0,science-health__united-states,
+TX,3078,4062,75000.0,science-health__united-states,
+OH,1293,3468,77836.0,science-health__united-states,
+CT,893,3368,89898.0,science-health__united-states,
+NJ,1416,2882,86284.38,science-health__united-states,
+MI,1138,2818,77000.0,science-health__united-states,
+FL,1847,2732,81244.0,science-health__united-states,
+PA,2346,2703,75000.0,science-health__united-states,
+,85,865,120078.0,science-health__bay-area,FOSTER CITY
+,554,608,93600.0,science-health__bay-area,SAN FRANCISCO
+,268,268,82000.0,science-health__bay-area,STANFORD
+,237,237,131000.0,science-health__bay-area,SOUTH SAN FRANCISCO
+,196,196,82100.0,science-health__bay-area,BERKELEY
+,146,194,114691.0,science-health__bay-area,SAN JOSE
+,150,173,105500.0,science-health__bay-area,PALO ALTO
+,96,96,115128.2,science-health__bay-area,MENLO PARK
+,69,93,125466.0,science-health__bay-area,FREMONT
+,30,89,95860.0,science-health__bay-area,BURLINGAME
+,61,76,107778.0,science-health__bay-area,OAKLAND
+,38,62,154515.505,science-health__bay-area,SANTA CLARA
+CA,3171,3580,93100.0,science-health__california-other,
+IL,2616,26621,78000.0,science-health__outside-california,
+NY,5767,18727,85000.0,science-health__outside-california,
+MA,4044,6377,94000.0,science-health__outside-california,
+MD,1598,4909,91270.0,science-health__outside-california,
+TX,3078,4062,75000.0,science-health__outside-california,
+OH,1293,3468,77836.0,science-health__outside-california,
+CT,893,3368,89898.0,science-health__outside-california,
+NJ,1416,2882,86284.38,science-health__outside-california,
+MI,1138,2818,77000.0,science-health__outside-california,
+FL,1847,2732,81244.0,science-health__outside-california,
+PA,2346,2703,75000.0,science-health__outside-california,
+WI,796,2633,78199.0,science-health__outside-california,
+CA,12082,20800,170000.0,other__united-states,
+NY,8109,10148,136000.0,other__united-states,
+TX,6631,8845,127500.0,other__united-states,
+WA,2720,7266,185037.0,other__united-states,
+FL,2699,3620,107743.0,other__united-states,
+MA,2683,3103,110000.0,other__united-states,
+IL,2390,2903,119416.5,other__united-states,
+GA,2252,2760,106000.0,other__united-states,
+NC,1921,2410,93662.4,other__united-states,
+NJ,1836,2106,146453.0,other__united-states,
+VA,1527,2049,99282.0,other__united-states,
+PA,1595,1886,111420.0,other__united-states,
+,724,5471,200304.0,other__bay-area,SANTA CLARA
+,1522,1942,200304.0,other__bay-area,SAN FRANCISCO
+,749,1621,208000.0,other__bay-area,SUNNYVALE
+,1007,1421,196128.64,other__bay-area,SAN JOSE
+,227,587,260000.0,other__bay-area,MENLO PARK
+,350,521,213512.0,other__bay-area,CUPERTINO
+,348,411,203826.5,other__bay-area,PALO ALTO
+,367,399,217289.0,other__bay-area,MOUNTAIN VIEW
+,28,370,262805.5,other__bay-area,REDWOOD SHORES
+,284,284,164730.5,other__bay-area,FREMONT
+,112,245,181165.5,other__bay-area,MILPITAS
+,89,198,193170.0,other__bay-area,FOSTER CITY
+CA,4897,5746,120000.0,other__california-other,
+NY,8109,10148,136000.0,other__outside-california,
+TX,6631,8845,127500.0,other__outside-california,
+WA,2720,7266,185037.0,other__outside-california,
+FL,2699,3620,107743.0,other__outside-california,
+MA,2683,3103,110000.0,other__outside-california,
+IL,2390,2903,119416.5,other__outside-california,
+GA,2252,2760,106000.0,other__outside-california,
+NC,1921,2410,93662.4,other__outside-california,
+NJ,1836,2106,146453.0,other__outside-california,
+VA,1527,2049,99282.0,other__outside-california,
+PA,1595,1886,111420.0,other__outside-california,
+MI,1444,1556,120019.5,other__outside-california,

@@ -1,0 +1,144 @@
+case_status,cases,segment_key
+Certified,550305,all-roles__united-states
+Certified - Withdrawn,31084,all-roles__united-states
+Denied,3921,all-roles__united-states
+Withdrawn,9511,all-roles__united-states
+Certified,72463,all-roles__bay-area
+Certified - Withdrawn,3492,all-roles__bay-area
+Denied,258,all-roles__bay-area
+Withdrawn,956,all-roles__bay-area
+Certified,30676,all-roles__california-other
+Certified - Withdrawn,1909,all-roles__california-other
+Denied,338,all-roles__california-other
+Withdrawn,519,all-roles__california-other
+Certified,447166,all-roles__outside-california
+Certified - Withdrawn,25683,all-roles__outside-california
+Denied,3325,all-roles__outside-california
+Withdrawn,8036,all-roles__outside-california
+Certified,1891,people-talent__united-states
+Certified - Withdrawn,82,people-talent__united-states
+Denied,25,people-talent__united-states
+Withdrawn,36,people-talent__united-states
+Certified,196,people-talent__bay-area
+Certified - Withdrawn,12,people-talent__bay-area
+Withdrawn,5,people-talent__bay-area
+Certified,172,people-talent__california-other
+Certified - Withdrawn,3,people-talent__california-other
+Denied,2,people-talent__california-other
+Withdrawn,3,people-talent__california-other
+Certified,1523,people-talent__outside-california
+Certified - Withdrawn,67,people-talent__outside-california
+Denied,23,people-talent__outside-california
+Withdrawn,28,people-talent__outside-california
+Certified,46407,data-analytics__united-states
+Certified - Withdrawn,2355,data-analytics__united-states
+Denied,238,data-analytics__united-states
+Withdrawn,733,data-analytics__united-states
+Certified,6548,data-analytics__bay-area
+Certified - Withdrawn,318,data-analytics__bay-area
+Denied,11,data-analytics__bay-area
+Withdrawn,106,data-analytics__bay-area
+Certified,2306,data-analytics__california-other
+Certified - Withdrawn,132,data-analytics__california-other
+Denied,11,data-analytics__california-other
+Withdrawn,37,data-analytics__california-other
+Certified,37553,data-analytics__outside-california
+Certified - Withdrawn,1905,data-analytics__outside-california
+Denied,216,data-analytics__outside-california
+Withdrawn,590,data-analytics__outside-california
+Certified,294405,software-it__united-states
+Certified - Withdrawn,12425,software-it__united-states
+Denied,1329,software-it__united-states
+Withdrawn,4458,software-it__united-states
+Certified,40691,software-it__bay-area
+Certified - Withdrawn,1663,software-it__bay-area
+Denied,100,software-it__bay-area
+Withdrawn,489,software-it__bay-area
+Certified,11802,software-it__california-other
+Certified - Withdrawn,527,software-it__california-other
+Denied,50,software-it__california-other
+Withdrawn,161,software-it__california-other
+Certified,241912,software-it__outside-california
+Certified - Withdrawn,10235,software-it__outside-california
+Denied,1179,software-it__outside-california
+Withdrawn,3808,software-it__outside-california
+Certified,26467,business-operations__united-states
+Certified - Withdrawn,1316,business-operations__united-states
+Denied,531,business-operations__united-states
+Withdrawn,576,business-operations__united-states
+Certified,3261,business-operations__bay-area
+Certified - Withdrawn,196,business-operations__bay-area
+Denied,32,business-operations__bay-area
+Withdrawn,61,business-operations__bay-area
+Certified,2448,business-operations__california-other
+Certified - Withdrawn,100,business-operations__california-other
+Denied,65,business-operations__california-other
+Withdrawn,54,business-operations__california-other
+Certified,20758,business-operations__outside-california
+Certified - Withdrawn,1020,business-operations__outside-california
+Denied,434,business-operations__outside-california
+Withdrawn,461,business-operations__outside-california
+Certified,23942,finance-risk__united-states
+Certified - Withdrawn,1432,finance-risk__united-states
+Denied,215,finance-risk__united-states
+Withdrawn,415,finance-risk__united-states
+Certified,2214,finance-risk__bay-area
+Certified - Withdrawn,129,finance-risk__bay-area
+Denied,12,finance-risk__bay-area
+Withdrawn,37,finance-risk__bay-area
+Certified,1863,finance-risk__california-other
+Certified - Withdrawn,85,finance-risk__california-other
+Denied,23,finance-risk__california-other
+Withdrawn,39,finance-risk__california-other
+Certified,19865,finance-risk__outside-california
+Certified - Withdrawn,1218,finance-risk__outside-california
+Denied,180,finance-risk__outside-california
+Withdrawn,339,finance-risk__outside-california
+Certified,53566,engineering__united-states
+Certified - Withdrawn,3358,engineering__united-states
+Denied,327,engineering__united-states
+Withdrawn,882,engineering__united-states
+Certified,10379,engineering__bay-area
+Certified - Withdrawn,526,engineering__bay-area
+Denied,33,engineering__bay-area
+Withdrawn,104,engineering__bay-area
+Certified,4788,engineering__california-other
+Certified - Withdrawn,291,engineering__california-other
+Denied,32,engineering__california-other
+Withdrawn,60,engineering__california-other
+Certified,38399,engineering__outside-california
+Certified - Withdrawn,2541,engineering__outside-california
+Denied,262,engineering__outside-california
+Withdrawn,718,engineering__outside-california
+Certified,43546,science-health__united-states
+Certified - Withdrawn,5489,science-health__united-states
+Denied,314,science-health__united-states
+Withdrawn,1097,science-health__united-states
+Certified,2394,science-health__bay-area
+Certified - Withdrawn,243,science-health__bay-area
+Denied,14,science-health__bay-area
+Withdrawn,55,science-health__bay-area
+Certified,2734,science-health__california-other
+Certified - Withdrawn,437,science-health__california-other
+Denied,35,science-health__california-other
+Withdrawn,86,science-health__california-other
+Certified,38418,science-health__outside-california
+Certified - Withdrawn,4809,science-health__outside-california
+Denied,265,science-health__outside-california
+Withdrawn,956,science-health__outside-california
+Certified,60081,other__united-states
+Certified - Withdrawn,4627,other__united-states
+Denied,942,other__united-states
+Withdrawn,1314,other__united-states
+Certified,6780,other__bay-area
+Certified - Withdrawn,405,other__bay-area
+Denied,56,other__bay-area
+Withdrawn,99,other__bay-area
+Certified,4563,other__california-other
+Certified - Withdrawn,334,other__california-other
+Denied,120,other__california-other
+Withdrawn,79,other__california-other
+Certified,48738,other__outside-california
+Certified - Withdrawn,3888,other__outside-california
+Denied,766,other__outside-california
+Withdrawn,1136,other__outside-california

@@ -1,0 +1,37 @@
+segment_key,job_family,market,cases,certified_filings,certified_positions,new_employment_positions,certification_rate_pct,median_salary_floor,salary_floor_p25,salary_floor_p75,median_premium_pct,market_salary_delta_pct,median_processing_days,p90_processing_days,top_10_employer_share_pct,low_premium_share_pct,below_prevailing_cases
+all-roles__united-states,All roles,United States,594821,581389,931457,455007,97.7,120000,90948,156229,5.2,0.0,7,9,29.4,43.5,0
+all-roles__bay-area,All roles,Bay Area,77169,75955,166852,98717,98.4,172931,140500,203794,3.8,44.1,7,9,52.6,45.1,0
+all-roles__california-other,All roles,California — Other,33442,32585,44078,19379,97.4,121451,91208,155000,4.4,1.2,7,9,24.4,45.2,0
+all-roles__outside-california,All roles,Outside California,484210,472849,720527,336911,97.7,112424,87600,146120,5.5,-6.3,7,9,28.7,43.2,0
+people-talent__united-states,People & Talent,United States,2034,1973,2607,1504,97.0,84760,62421,126780,7.3,0.0,7,8,29.6,38.5,0
+people-talent__bay-area,People & Talent,Bay Area,213,208,333,191,97.7,139214,101128,177875,9.2,64.2,7,8,54.4,34.0,0
+people-talent__california-other,People & Talent,California — Other,180,175,208,146,97.2,68000,57117,100000,4.0,-19.8,7,8,35.6,46.6,0
+people-talent__outside-california,People & Talent,Outside California,1641,1590,2066,1167,96.9,81550,62320,120526,7.2,-3.8,7,8,29.5,38.2,0
+data-analytics__united-states,Data & Analytics,United States,49733,48762,70983,30085,98.0,120600,93769,155691,9.7,0.0,7,8,32.0,35.4,0
+data-analytics__bay-area,Data & Analytics,Bay Area,6983,6866,11351,5465,98.3,165000,138865,193100,8.7,36.8,7,9,41.5,35.5,0
+data-analytics__california-other,Data & Analytics,California — Other,2486,2438,3220,1399,98.1,115677,88608,150000,8.6,-4.1,7,9,28.7,35.5,0
+data-analytics__outside-california,Data & Analytics,Outside California,40264,39458,56412,23221,98.0,115000,91270,147193,9.9,-4.6,7,8,33.8,35.4,0
+software-it__united-states,Software & IT,United States,312617,306830,478791,196223,98.1,125445,101318,156008,1.4,0.0,7,8,31.7,51.4,0
+software-it__bay-area,Software & IT,Bay Area,42943,42354,92173,51713,98.6,180950,151305,206315,3.5,44.2,7,9,56.4,45.8,0
+software-it__california-other,Software & IT,California — Other,12540,12329,18393,7195,98.3,130957,109782,159027,0.8,4.4,7,8,34.5,53.5,0
+software-it__outside-california,Software & IT,Outside California,257134,252147,368225,137315,98.1,118333,97032,145700,1.1,-5.7,7,8,30.6,52.2,0
+business-operations__united-states,Business & Operations,United States,28890,27783,42797,21705,96.2,110000,79536,156000,9.8,0.0,7,8,37.1,35.7,0
+business-operations__bay-area,Business & Operations,Bay Area,3550,3457,6272,3616,97.4,152181,116635,191464,7.9,38.3,7,8,48.1,37.1,0
+business-operations__california-other,Business & Operations,California — Other,2667,2548,3459,1748,95.5,95500,67600,140000,7.6,-13.2,7,8,28.6,36.0,0
+business-operations__outside-california,Business & Operations,Outside California,22673,21778,33066,16341,96.1,105000,77251,149469,10.4,-4.5,7,8,40.3,35.4,0
+finance-risk__united-states,Finance & Risk,United States,26004,25374,41161,26008,97.6,115000,85862,155746,17.7,0.0,7,9,55.3,24.2,0
+finance-risk__bay-area,Finance & Risk,Bay Area,2392,2343,3158,1671,98.0,132787,102500,167625,14.0,15.5,7,9,47.7,27.9,0
+finance-risk__california-other,Finance & Risk,California — Other,2010,1948,2362,1268,96.9,95000,78000,125000,14.0,-17.4,7,8,42.3,31.4,0
+finance-risk__outside-california,Finance & Risk,Outside California,21602,21083,35641,23069,97.6,115000,85301,157394,18.6,0.0,7,9,58.8,23.2,0
+engineering__united-states,Engineering,United States,58133,56924,93475,53528,97.9,110171,88234,140998,4.3,0.0,7,9,40.3,44.2,0
+engineering__bay-area,Engineering,Bay Area,11042,10905,34778,25232,98.8,155750,133910,185000,0.2,41.4,7,9,72.8,56.9,0
+engineering__california-other,Engineering,California — Other,5171,5079,7110,3421,98.2,119434,98946,143187,2.3,8.4,7,9,43.2,49.4,0
+engineering__outside-california,Engineering,Outside California,41920,40940,51587,24875,97.7,100000,83637,124051,6.0,-9.2,7,9,24.0,40.2,0
+science-health__united-states,Science & Health,United States,50446,49035,112968,87395,97.2,84800,69619,141000,13.8,0.0,7,18,54.8,28.4,0
+science-health__bay-area,Science & Health,Bay Area,2706,2637,3733,2310,97.5,109658,84000,140000,4.0,29.3,7,10,52.2,45.4,0
+science-health__california-other,Science & Health,California — Other,3292,3171,3580,1774,96.3,91638,76500,140000,7.7,8.1,7,84,30.9,40.6,0
+science-health__outside-california,Science & Health,Outside California,44448,43227,105655,83311,97.3,82800,68422,141836,15.0,-2.4,7,17,58.0,26.5,0
+other__united-states,Other,United States,66964,64708,88675,38559,96.6,121930,72333,185600,10.4,0.0,7,10,24.8,33.4,0
+other__bay-area,Other,Bay Area,7340,7185,15054,8519,97.9,200304,150000,245000,5.5,64.3,7,9,56.8,41.5,0
+other__california-other,Other,California — Other,5096,4897,5746,2428,96.1,123628,83000,180000,8.8,1.4,7,10,19.6,36.5,0
+other__outside-california,Other,Outside California,54528,52626,67875,27612,96.5,110000,68276,175000,11.4,-9.8,7,10,21.0,32.0,0

@@ -1,0 +1,429 @@
+occupation,filings,positions,median_salary_floor,segment_key
+Software Developers,177972,290017,135403.0,all-roles__united-states
+Information Technology Project Managers,20238,36192,131097.075,all-roles__united-states
+Computer Systems Engineers/Architects,25778,34338,102731.0,all-roles__united-states
+Physical Therapists,2003,32838,81120.0,all-roles__united-states
+"Electronics Engineers, Except Computer",8052,32623,148000.0,all-roles__united-states
+Software Quality Assurance Analysts and Testers,19385,29018,103500.0,all-roles__united-states
+Data Scientists,19143,28509,128398.0,all-roles__united-states
+Occupational Therapists,837,26611,72113.6,all-roles__united-states
+Computer and Information Systems Managers,13362,23514,197499.99,all-roles__united-states
+Business Intelligence Analysts,13173,19958,116064.0,all-roles__united-states
+Computer Systems Analysts,13680,16917,105300.0,all-roles__united-states
+Computer Programmers,14049,16344,91250.0,all-roles__united-states
+Software Developers,28799,64844,186000.0,all-roles__bay-area
+"Electronics Engineers, Except Computer",3179,20764,172711.0,all-roles__bay-area
+Information Technology Project Managers,2573,7243,173638.0,all-roles__bay-area
+Computer and Information Systems Managers,2763,5684,237120.0,all-roles__bay-area
+Data Scientists,3316,5642,173112.5,all-roles__bay-area
+Software Quality Assurance Analysts and Testers,2326,4940,147974.6,all-roles__bay-area
+Computer and Information Research Scientists,1500,4005,198737.5,all-roles__bay-area
+Mechanical Engineers,1506,2892,155043.0,all-roles__bay-area
+Architectural and Engineering Managers,605,2854,218254.0,all-roles__bay-area
+Computer Systems Engineers/Architects,1795,2637,139589.0,all-roles__bay-area
+Sales Engineers,704,2603,166650.0,all-roles__bay-area
+Electrical Engineers,1365,2519,165000.0,all-roles__bay-area
+Software Developers,6797,10858,148161.97,all-roles__california-other
+"Electronics Engineers, Except Computer",1381,2531,133600.0,all-roles__california-other
+Computer Systems Engineers/Architects,1003,1424,109782.0,all-roles__california-other
+Information Technology Project Managers,913,1336,136906.0,all-roles__california-other
+Software Quality Assurance Analysts and Testers,904,1285,112299.0,all-roles__california-other
+Accountants and Auditors,1107,1282,90000.0,all-roles__california-other
+Electrical Engineers,603,1130,132870.0,all-roles__california-other
+Computer and Information Systems Managers,691,1082,200000.0,all-roles__california-other
+Business Intelligence Analysts,721,1025,103958.0,all-roles__california-other
+Data Scientists,817,1019,120800.0,all-roles__california-other
+Mechanical Engineers,785,918,120000.0,all-roles__california-other
+Management Analysts,444,881,95153.0,all-roles__california-other
+Software Developers,142376,214315,127878.0,all-roles__outside-california
+Physical Therapists,1875,32710,81057.59999999999,all-roles__outside-california
+Computer Systems Engineers/Architects,22980,30277,99986.0,all-roles__outside-california
+Information Technology Project Managers,16752,27613,124800.0,all-roles__outside-california
+Occupational Therapists,772,26545,71905.6,all-roles__outside-california
+Software Quality Assurance Analysts and Testers,16155,22793,101234.0,all-roles__outside-california
+Data Scientists,15010,21848,117055.0,all-roles__outside-california
+Computer and Information Systems Managers,9908,16748,185265.215,all-roles__outside-california
+Business Intelligence Analysts,10941,16452,111966.0,all-roles__outside-california
+Computer Systems Analysts,12307,15061,105000.0,all-roles__outside-california
+Computer Programmers,12319,14476,90000.0,all-roles__outside-california
+Management Analysts,5905,12656,116418.0,all-roles__outside-california
+Human Resources Specialists,920,1246,76851.48999999999,people-talent__united-states
+Training and Development Specialists,469,492,66955.2,people-talent__united-states
+Human Resources Managers,323,420,160000.0,people-talent__united-states
+"Compensation, Benefits, and Job Analysis Specialists",127,315,85654.0,people-talent__united-states
+Business Intelligence Analysts,22,22,129911.0,people-talent__united-states
+Data Scientists,16,16,135797.5,people-talent__united-states
+Operations Research Analysts,12,12,147849.5,people-talent__united-states
+"Educational, Guidance, and Career Counselors and Advisors",10,10,51837.5,people-talent__united-states
+Management Analysts,6,6,84204.0,people-talent__united-states
+"Human Resources Assistants, Except Payroll and Timekeeping",5,5,40560.0,people-talent__united-states
+Market Research Analysts and Marketing Specialists,5,5,52000.0,people-talent__united-states
+Coaches and Scouts,4,4,60923.0,people-talent__united-states
+Human Resources Specialists,100,169,127372.0,people-talent__bay-area
+Human Resources Managers,55,87,198640.0,people-talent__bay-area
+"Compensation, Benefits, and Job Analysis Specialists",12,36,136550.0,people-talent__bay-area
+Training and Development Specialists,26,26,78062.0,people-talent__bay-area
+Data Scientists,5,5,180128.0,people-talent__bay-area
+Operations Research Analysts,4,4,155335.0,people-talent__bay-area
+"Educational, Guidance, and Career Counselors and Advisors",2,2,92321.0,people-talent__bay-area
+Business Intelligence Analysts,1,1,205412.0,people-talent__bay-area
+"Compensation, Benefits, and Job Analysis Specialis",1,1,148400.0,people-talent__bay-area
+"Meeting, Convention, and Event Planners",1,1,68640.0,people-talent__bay-area
+Software Developers,1,1,200000.0,people-talent__bay-area
+Human Resources Specialists,70,79,71469.0,people-talent__california-other
+Training and Development Specialists,60,60,57117.0,people-talent__california-other
+Human Resources Managers,25,49,160688.0,people-talent__california-other
+"Compensation, Benefits, and Job Analysis Specialists",14,14,69082.5,people-talent__california-other
+Operations Research Analysts,2,2,139349.5,people-talent__california-other
+"Education Administrators, Postsecondary",1,1,82380.0,people-talent__california-other
+HUMAN RESOURCE MANAGERS,1,1,140000.0,people-talent__california-other
+Information Technology Project Managers,1,1,174438.68,people-talent__california-other
+Management Analysts,1,1,62442.0,people-talent__california-other
+Human Resources Specialists,750,998,74500.0,people-talent__outside-california
+Training and Development Specialists,383,406,66955.2,people-talent__outside-california
+Human Resources Managers,243,284,155000.0,people-talent__outside-california
+"Compensation, Benefits, and Job Analysis Specialists",101,265,85400.12,people-talent__outside-california
+Business Intelligence Analysts,21,21,129822.0,people-talent__outside-california
+Data Scientists,11,11,127025.0,people-talent__outside-california
+"Educational, Guidance, and Career Counselors and Advisors",8,8,46187.5,people-talent__outside-california
+Operations Research Analysts,6,6,147000.0,people-talent__outside-california
+"Human Resources Assistants, Except Payroll and Timekeeping",5,5,40560.0,people-talent__outside-california
+Management Analysts,5,5,85000.0,people-talent__outside-california
+Market Research Analysts and Marketing Specialists,5,5,52000.0,people-talent__outside-california
+Coaches and Scouts,4,4,60923.0,people-talent__outside-california
+Data Scientists,19127,28493,128398.0,data-analytics__united-states
+Business Intelligence Analysts,13151,19936,116064.0,data-analytics__united-states
+Operations Research Analysts,8012,12104,119600.0,data-analytics__united-states
+Statisticians,3395,4963,133250.0,data-analytics__united-states
+Biostatisticians,907,955,108716.4,data-analytics__united-states
+Clinical Data Managers,704,705,109200.0,data-analytics__united-states
+Software Developers,653,681,121446.0,data-analytics__united-states
+Computer and Information Systems Managers,242,278,205190.0,data-analytics__united-states
+Computer Systems Analysts,242,261,99840.0,data-analytics__united-states
+Database Architects,125,261,122949.0,data-analytics__united-states
+Database Administrators,237,237,93000.0,data-analytics__united-states
+Management Analysts,96,136,102762.5,data-analytics__united-states
+Data Scientists,3311,5637,173000.0,data-analytics__bay-area
+Business Intelligence Analysts,1510,2480,158642.0,data-analytics__bay-area
+Operations Research Analysts,1191,2119,145000.0,data-analytics__bay-area
+Statisticians,378,530,164150.0,data-analytics__bay-area
+Biostatisticians,73,115,121421.38,data-analytics__bay-area
+Computer and Information Systems Managers,70,79,230000.0,data-analytics__bay-area
+Clinical Data Managers,42,42,145965.5,data-analytics__bay-area
+Industrial Engineers,11,35,145205.0,data-analytics__bay-area
+Database Architects,9,33,154981.0,data-analytics__bay-area
+Software Developers,29,29,172931.0,data-analytics__bay-area
+Computer Systems Analysts,18,27,121444.5,data-analytics__bay-area
+Computer and Information Research Scientists,24,24,192461.0,data-analytics__bay-area
+Business Intelligence Analysts,721,1025,103958.0,data-analytics__california-other
+Data Scientists,817,1019,120800.0,data-analytics__california-other
+Operations Research Analysts,453,663,110000.0,data-analytics__california-other
+Statisticians,121,139,118664.0,data-analytics__california-other
+Clinical Data Managers,63,63,87630.0,data-analytics__california-other
+Biostatisticians,60,60,115000.0,data-analytics__california-other
+Software Developers,24,48,128304.5,data-analytics__california-other
+Information Technology Project Managers,7,31,132613.0,data-analytics__california-other
+Computer Systems Analysts,15,15,100800.0,data-analytics__california-other
+Computer and Information Systems Managers,15,15,190000.0,data-analytics__california-other
+Market Research Analysts and Marketing Specialists,14,14,83040.0,data-analytics__california-other
+Database Administrators,9,9,89586.0,data-analytics__california-other
+Data Scientists,14999,21837,117000.0,data-analytics__outside-california
+Business Intelligence Analysts,10920,16431,111966.0,data-analytics__outside-california
+Operations Research Analysts,6368,9322,114409.35,data-analytics__outside-california
+Statisticians,2896,4294,128700.0,data-analytics__outside-california
+Biostatisticians,774,780,106600.0,data-analytics__outside-california
+Software Developers,600,604,116518.5,data-analytics__outside-california
+Clinical Data Managers,599,600,106500.0,data-analytics__outside-california
+Database Architects,108,220,118551.0,data-analytics__outside-california
+Computer Systems Analysts,209,219,97240.0,data-analytics__outside-california
+Database Administrators,208,208,90906.0,data-analytics__outside-california
+Computer and Information Systems Managers,157,184,195000.0,data-analytics__outside-california
+Management Analysts,81,121,100000.0,data-analytics__outside-california
+Software Developers,177313,289330,135560.0,software-it__united-states
+Information Technology Project Managers,20152,36082,131000.0,software-it__united-states
+Computer Systems Engineers/Architects,25714,34274,102731.0,software-it__united-states
+Software Quality Assurance Analysts and Testers,19349,28982,103500.0,software-it__united-states
+Computer Systems Analysts,13435,16653,105500.0,software-it__united-states
+Computer Programmers,13951,16245,91180.0,software-it__united-states
+Computer and Information Research Scientists,3907,9542,182000.0,software-it__united-states
+Database Administrators,7011,8875,112986.0,software-it__united-states
+Network and Computer Systems Administrators,5480,8871,95000.0,software-it__united-states
+Information Security Analysts,4195,8462,137000.0,software-it__united-states
+Database Architects,3814,5106,139500.0,software-it__united-states
+Computer Network Architects,2181,4370,137410.0,software-it__united-states
+Software Developers,28769,64814,186000.0,software-it__bay-area
+Information Technology Project Managers,2565,7235,173638.0,software-it__bay-area
+Software Quality Assurance Analysts and Testers,2324,4938,147974.6,software-it__bay-area
+Computer and Information Research Scientists,1476,3981,198937.5,software-it__bay-area
+Computer Systems Engineers/Architects,1792,2634,139589.0,software-it__bay-area
+Computer Programmers,1280,1397,126693.0,software-it__bay-area
+Computer Systems Analysts,797,1218,136074.0,software-it__bay-area
+Network and Computer Systems Administrators,428,1162,123786.0,software-it__bay-area
+Computer Network Architects,314,879,168781.5,software-it__bay-area
+Database Administrators,550,781,130000.0,software-it__bay-area
+Information Security Analysts,402,627,178300.0,software-it__bay-area
+Information Security Engineers,265,588,173638.0,software-it__bay-area
+Software Developers,6773,10810,148324.0,software-it__california-other
+Computer Systems Engineers/Architects,1001,1422,109782.0,software-it__california-other
+Information Technology Project Managers,905,1304,136906.0,software-it__california-other
+Software Quality Assurance Analysts and Testers,901,1282,112299.0,software-it__california-other
+Computer Systems Analysts,543,596,114379.0,software-it__california-other
+Computer and Information Research Scientists,196,503,165000.0,software-it__california-other
+Computer Programmers,444,465,94827.0,software-it__california-other
+Database Administrators,290,374,119999.88,software-it__california-other
+Network and Computer Systems Administrators,250,306,98060.0,software-it__california-other
+Database Architects,162,215,150119.0,software-it__california-other
+Information Security Analysts,163,189,134900.0,software-it__california-other
+Computer Network Architects,93,158,135000.0,software-it__california-other
+Software Developers,141771,213706,127878.0,software-it__outside-california
+Computer Systems Engineers/Architects,22921,30218,99840.0,software-it__outside-california
+Information Technology Project Managers,16682,27543,124779.0,software-it__outside-california
+Software Quality Assurance Analysts and Testers,16124,22762,101234.0,software-it__outside-california
+Computer Systems Analysts,12095,14839,105019.0,software-it__outside-california
+Computer Programmers,12227,14383,90000.0,software-it__outside-california
+Database Administrators,6171,7720,110000.0,software-it__outside-california
+Information Security Analysts,3630,7646,130254.0,software-it__outside-california
+Network and Computer Systems Administrators,4802,7403,93225.5,software-it__outside-california
+Computer and Information Research Scientists,2235,5058,169442.0,software-it__outside-california
+Database Architects,3321,4490,135000.0,software-it__outside-california
+Computer Network Architects,1774,3333,130448.5,software-it__outside-california
+Management Analysts,6866,15037,120000.0,business-operations__united-states
+Market Research Analysts and Marketing Specialists,5491,6890,80642.0,business-operations__united-states
+Project Management Specialists,3172,4940,117551.5,business-operations__united-states
+Marketing Managers,2579,3836,175215.0,business-operations__united-states
+General and Operations Managers,2240,2684,126693.0,business-operations__united-states
+Logisticians,1421,2590,100000.0,business-operations__united-states
+Logistics Analysts,948,1153,79960.0,business-operations__united-states
+Sales Managers,854,1024,152660.575,business-operations__united-states
+Regulatory Affairs Specialists,873,912,91520.0,business-operations__united-states
+Cost Estimators,754,756,90000.0,business-operations__united-states
+Logistics Engineers,483,625,94640.0,business-operations__united-states
+"Business Operations Specialists, All Other",553,602,70000.0,business-operations__united-states
+Management Analysts,609,1632,160613.0,business-operations__bay-area
+Marketing Managers,512,1016,208000.0,business-operations__bay-area
+Project Management Specialists,508,871,157373.0,business-operations__bay-area
+Market Research Analysts and Marketing Specialists,675,810,136356.0,business-operations__bay-area
+Logisticians,249,540,129600.0,business-operations__bay-area
+General and Operations Managers,296,527,172786.0,business-operations__bay-area
+Logistics Analysts,109,253,115000.0,business-operations__bay-area
+Sales Managers,107,149,189000.0,business-operations__bay-area
+Regulatory Affairs Specialists,95,104,110000.0,business-operations__bay-area
+"Business Operations Specialists, All Other",69,78,91250.0,business-operations__bay-area
+Logistics Engineers,56,70,130534.185,business-operations__bay-area
+Cost Estimators,56,56,125000.0,business-operations__bay-area
+Management Analysts,438,875,95653.0,business-operations__california-other
+Market Research Analysts and Marketing Specialists,709,847,67600.0,business-operations__california-other
+Marketing Managers,268,310,173742.5,business-operations__california-other
+Project Management Specialists,206,305,115756.2,business-operations__california-other
+General and Operations Managers,232,278,120474.0,business-operations__california-other
+Logistics Analysts,136,178,68640.0,business-operations__california-other
+Logisticians,117,165,75000.0,business-operations__california-other
+Sales Managers,102,111,135000.0,business-operations__california-other
+Regulatory Affairs Specialists,55,73,92518.0,business-operations__california-other
+"Business Operations Specialists, All Other",57,62,54080.0,business-operations__california-other
+Cost Estimators,53,54,93496.0,business-operations__california-other
+Search Marketing Strategists,39,39,60000.0,business-operations__california-other
+Management Analysts,5819,12530,117416.0,business-operations__outside-california
+Market Research Analysts and Marketing Specialists,4107,5233,80000.0,business-operations__outside-california
+Project Management Specialists,2458,3764,108739.5,business-operations__outside-california
+Marketing Managers,1799,2510,163818.0,business-operations__outside-california
+Logisticians,1055,1885,91900.0,business-operations__outside-california
+General and Operations Managers,1712,1879,119069.7,business-operations__outside-california
+Sales Managers,645,764,149760.0,business-operations__outside-california
+Regulatory Affairs Specialists,723,735,87693.0,business-operations__outside-california
+Logistics Analysts,703,722,78042.0,business-operations__outside-california
+Cost Estimators,645,646,87000.0,business-operations__outside-california
+Logistics Engineers,396,524,90852.5,business-operations__outside-california
+"Business Operations Specialists, All Other",427,462,68556.8,business-operations__outside-california
+Accountants and Auditors,10076,12729,94000.01,finance-risk__united-states
+Financial and Investment Analysts,8744,12593,135000.0,finance-risk__united-states
+Financial Quantitative Analysts,3661,7240,140000.0,finance-risk__united-states
+Financial Risk Specialists,1434,4398,132499.9,finance-risk__united-states
+Financial Examiners,161,2843,92000.0,finance-risk__united-states
+Credit Analysts,352,356,113071.83,finance-risk__united-states
+Budget Analysts,306,320,78104.0,finance-risk__united-states
+"Financial Specialists, All Other",230,230,84450.0,finance-risk__united-states
+Personal Financial Advisors,97,98,84000.0,finance-risk__united-states
+Financial Analysts,92,95,110000.0,finance-risk__united-states
+"Fraud Examiners, Investigators and Analysts",50,88,166997.5,finance-risk__united-states
+Insurance Underwriters,50,50,90900.0,finance-risk__united-states
+Accountants and Auditors,1171,1582,118000.0,finance-risk__bay-area
+Financial and Investment Analysts,866,1182,152069.0,finance-risk__bay-area
+Financial Quantitative Analysts,162,223,131269.0,finance-risk__bay-area
+Financial Risk Specialists,64,73,158538.44,finance-risk__bay-area
+Budget Analysts,12,26,107700.0,finance-risk__bay-area
+Credit Analysts,20,20,123469.0,finance-risk__bay-area
+"Financial Specialists, All Other",19,19,99621.0,finance-risk__bay-area
+Financial Analysts,8,11,152500.0,finance-risk__bay-area
+Personal Financial Advisors,6,7,132000.0,finance-risk__bay-area
+Financial Examiners,3,3,135000.0,finance-risk__bay-area
+"Fraud Examiners, Investigators and Analysts",3,3,175000.0,finance-risk__bay-area
+Appraisers and Assessors of Real Estate,2,2,1147500.0,finance-risk__bay-area
+Accountants and Auditors,1107,1282,90000.0,finance-risk__california-other
+Financial and Investment Analysts,538,650,100000.0,finance-risk__california-other
+Financial Quantitative Analysts,120,145,100000.0,finance-risk__california-other
+Financial Risk Specialists,48,116,116641.5,finance-risk__california-other
+Budget Analysts,38,38,74526.4,finance-risk__california-other
+"Fraud Examiners, Investigators and Analysts",3,37,115981.0,finance-risk__california-other
+"Financial Specialists, All Other",27,27,83200.0,finance-risk__california-other
+Credit Analysts,26,26,76406.0,finance-risk__california-other
+Personal Financial Advisors,15,15,62400.0,finance-risk__california-other
+Financial Analysts,6,6,75337.4,finance-risk__california-other
+Loan Officers,5,5,84000.0,finance-risk__california-other
+Insurance Underwriters,4,4,102383.0,finance-risk__california-other
+Financial and Investment Analysts,7340,10761,135000.0,finance-risk__outside-california
+Accountants and Auditors,7798,9865,90263.94,finance-risk__outside-california
+Financial Quantitative Analysts,3379,6872,141200.0,finance-risk__outside-california
+Financial Risk Specialists,1322,4209,130950.0,finance-risk__outside-california
+Financial Examiners,155,2837,92000.0,finance-risk__outside-california
+Credit Analysts,306,310,114440.0,finance-risk__outside-california
+Budget Analysts,256,256,77909.5,finance-risk__outside-california
+"Financial Specialists, All Other",184,184,84999.98,finance-risk__outside-california
+Financial Analysts,78,78,110000.0,finance-risk__outside-california
+Personal Financial Advisors,76,76,85000.0,finance-risk__outside-california
+"Fraud Examiners, Investigators and Analysts",44,48,166997.5,finance-risk__outside-california
+Insurance Underwriters,45,45,90000.0,finance-risk__outside-california
+"Electronics Engineers, Except Computer",8050,32621,148000.0,engineering__united-states
+Mechanical Engineers,10033,12057,103103.25,engineering__united-states
+Electrical Engineers,7399,9622,120199.1,engineering__united-states
+Industrial Engineers,5682,7923,107776.95,engineering__united-states
+Civil Engineers,5541,6042,90000.0,engineering__united-states
+Materials Engineers,2038,3328,113609.5,engineering__united-states
+Computer Hardware Engineers,1336,3241,167275.0,engineering__united-states
+Validation Engineers,2534,2885,99000.0,engineering__united-states
+Manufacturing Engineers,2190,2507,107437.0,engineering__united-states
+"Architects, Except Landscape and Naval",1908,1994,76791.07,engineering__united-states
+Chemical Engineers,1119,1408,112861.0,engineering__united-states
+Bioengineers and Biomedical Engineers,1349,1394,99757.0,engineering__united-states
+"Electronics Engineers, Except Computer",3179,20764,172711.0,engineering__bay-area
+Mechanical Engineers,1505,2891,155043.0,engineering__bay-area
+Electrical Engineers,1364,2518,165000.0,engineering__bay-area
+Industrial Engineers,956,2062,146199.97999999998,engineering__bay-area
+Computer Hardware Engineers,674,1642,188069.27000000002,engineering__bay-area
+Materials Engineers,334,1090,144664.0,engineering__bay-area
+Manufacturing Engineers,403,506,144154.79,engineering__bay-area
+Validation Engineers,369,469,139360.0,engineering__bay-area
+Chemical Engineers,135,400,136200.0,engineering__bay-area
+Civil Engineers,325,375,109218.96,engineering__bay-area
+Human Factors Engineers and Ergonomists,116,309,143100.0,engineering__bay-area
+Robotics Engineers,253,254,169000.0,engineering__bay-area
+"Electronics Engineers, Except Computer",1380,2530,133381.0,engineering__california-other
+Electrical Engineers,603,1130,132870.0,engineering__california-other
+Mechanical Engineers,785,918,120000.0,engineering__california-other
+Civil Engineers,372,373,100000.0,engineering__california-other
+Industrial Engineers,308,334,115000.0,engineering__california-other
+"Architects, Except Landscape and Naval",237,237,77995.94,engineering__california-other
+Manufacturing Engineers,177,236,115000.0,engineering__california-other
+Validation Engineers,189,198,100000.0,engineering__california-other
+Bioengineers and Biomedical Engineers,158,158,108492.9,engineering__california-other
+Computer Hardware Engineers,78,155,170850.0,engineering__california-other
+Automotive Engineers,86,86,142950.0,engineering__california-other
+Chemical Engineers,60,84,116000.0,engineering__california-other
+"Electronics Engineers, Except Computer",3491,9327,128200.0,engineering__outside-california
+Mechanical Engineers,7743,8248,96949.0,engineering__outside-california
+Electrical Engineers,5432,5974,110227.5,engineering__outside-california
+Industrial Engineers,4418,5527,100000.08,engineering__outside-california
+Civil Engineers,4844,5294,87359.5,engineering__outside-california
+Validation Engineers,1976,2218,95000.0,engineering__outside-california
+Materials Engineers,1650,2184,110219.0,engineering__outside-california
+Manufacturing Engineers,1610,1765,99840.0,engineering__outside-california
+"Architects, Except Landscape and Naval",1520,1556,75000.0,engineering__outside-california
+Computer Hardware Engineers,584,1444,148000.0,engineering__outside-california
+Bioengineers and Biomedical Engineers,960,996,93538.0,engineering__outside-california
+Chemical Engineers,924,924,110000.0,engineering__outside-california
+Physical Therapists,2003,32838,81120.0,science-health__united-states
+Occupational Therapists,837,26611,72113.6,science-health__united-states
+"Medical Scientists, Except Epidemiologists",5592,6049,74088.0,science-health__united-states
+"Physicians, All Other",4431,5563,205000.0,science-health__united-states
+Medical and Clinical Laboratory Technologists,2686,3380,66518.4,science-health__united-states
+Biochemists and Biophysicists,3147,3342,77267.0,science-health__united-states
+Registered Nurses,1304,3342,80558.4,science-health__united-states
+Chemists,2312,2553,85572.5,science-health__united-states
+Molecular and Cellular Biologists,1949,2016,77250.0,science-health__united-states
+Hospitalists,1700,1919,277326.4,science-health__united-states
+General Internal Medicine Physicians,1324,1562,240178.0,science-health__united-states
+Bioinformatics Scientists,1401,1539,90000.0,science-health__united-states
+Biochemists and Biophysicists,464,617,90000.0,science-health__bay-area
+"Medical Scientists, Except Epidemiologists",213,442,113300.0,science-health__bay-area
+Chemists,168,370,122680.0,science-health__bay-area
+Molecular and Cellular Biologists,272,329,95000.0,science-health__bay-area
+Bioinformatics Scientists,166,281,120000.0,science-health__bay-area
+Physicists,156,247,122850.0,science-health__bay-area
+Speech-Language Pathologists,136,236,96782.4,science-health__bay-area
+Economists,98,125,149831.62,science-health__bay-area
+Social Science Research Assistants,41,100,75816.0,science-health__bay-area
+"Biological Scientists, All Other",75,99,112258.0,science-health__bay-area
+Materials Scientists,63,87,136815.76,science-health__bay-area
+Physical Therapists,67,67,120640.0,science-health__bay-area
+Speech-Language Pathologists,151,360,93600.0,science-health__california-other
+Biochemists and Biophysicists,321,345,78099.63,science-health__california-other
+"Medical Scientists, Except Epidemiologists",301,301,82100.0,science-health__california-other
+Medical and Clinical Laboratory Technologists,156,242,79768.0,science-health__california-other
+Molecular and Cellular Biologists,188,188,78000.04000000001,science-health__california-other
+"Dentists, General",160,160,190000.0,science-health__california-other
+Chemists,127,151,100000.0,science-health__california-other
+Veterinarians,104,104,150000.0,science-health__california-other
+Bioinformatics Scientists,99,99,92500.0,science-health__california-other
+Physicists,98,98,82930.0,science-health__california-other
+"Physicians, All Other",89,89,240000.0,science-health__california-other
+"Biological Scientists, All Other",88,88,82500.0,science-health__california-other
+Physical Therapists,1875,32710,81057.59999999999,science-health__outside-california
+Occupational Therapists,772,26545,71905.6,science-health__outside-california
+"Physicians, All Other",4323,5455,205000.0,science-health__outside-california
+"Medical Scientists, Except Epidemiologists",5078,5306,72000.0,science-health__outside-california
+Registered Nurses,1287,3319,80038.4,science-health__outside-california
+Medical and Clinical Laboratory Technologists,2497,3096,65977.59999999999,science-health__outside-california
+Biochemists and Biophysicists,2362,2380,75000.0,science-health__outside-california
+Chemists,2017,2032,83200.0,science-health__outside-california
+Hospitalists,1659,1877,276640.0,science-health__outside-california
+Molecular and Cellular Biologists,1489,1499,75000.0,science-health__outside-california
+General Internal Medicine Physicians,1238,1473,240000.0,science-health__outside-california
+Bioinformatics Scientists,1136,1159,87610.0,science-health__outside-california
+Computer and Information Systems Managers,13119,23235,197300.0,other__united-states
+Sales Engineers,2607,5502,145000.0,other__united-states
+Architectural and Engineering Managers,2537,5398,180000.0,other__united-states
+Lawyers,2719,3009,225000.0,other__united-states
+"Elementary School Teachers, Except Special Education",2508,2806,60500.0,other__united-states
+Graphic Designers,1602,2746,110000.0,other__united-states
+"Secondary School Teachers, Except Special and Career/Technical Education",2179,2427,57544.0,other__united-states
+"Health Specialties Teachers, Postsecondary",2348,2387,140000.0,other__united-states
+Supply Chain Managers,1099,2039,136000.0,other__united-states
+Financial Managers,1698,1947,190757.0,other__united-states
+"Business Teachers, Postsecondary",1504,1510,138652.28999999998,other__united-states
+"Engineering Teachers, Postsecondary",1501,1505,100000.0,other__united-states
+Computer and Information Systems Managers,2693,5605,237120.0,other__bay-area
+Architectural and Engineering Managers,601,2850,218000.0,other__bay-area
+Sales Engineers,704,2603,166650.0,other__bay-area
+Graphic Designers,437,788,150000.0,other__bay-area
+Supply Chain Managers,222,287,164900.0,other__bay-area
+Financial Managers,226,275,209832.0,other__bay-area
+Lawyers,245,249,225000.0,other__bay-area
+Industrial Production Managers,185,242,178710.0,other__bay-area
+Commercial and Industrial Designers,164,169,150000.0,other__bay-area
+Purchasing Managers,46,106,165800.0,other__bay-area
+Chief Executives,102,102,239600.0,other__bay-area
+Construction Managers,93,102,139655.0,other__bay-area
+Computer and Information Systems Managers,676,1067,200000.0,other__california-other
+Architectural and Engineering Managers,243,308,182728.0,other__california-other
+Graphic Designers,189,243,90000.0,other__california-other
+Lawyers,223,236,165630.0,other__california-other
+Sales Engineers,167,228,130499.0,other__california-other
+"Transportation, Storage, and Distribution Managers",38,137,142800.0,other__california-other
+Financial Managers,117,135,175400.0,other__california-other
+Construction Managers,121,123,120016.0,other__california-other
+"Health Specialties Teachers, Postsecondary",118,121,129000.0,other__california-other
+Commercial and Industrial Designers,112,121,95000.0,other__california-other
+Chief Executives,105,105,235000.0,other__california-other
+Supply Chain Managers,91,100,125000.0,other__california-other
+Computer and Information Systems Managers,9750,16563,185100.0,other__outside-california
+Sales Engineers,1736,2671,135610.0,other__outside-california
+"Elementary School Teachers, Except Special Education",2333,2630,59324.0,other__outside-california
+Lawyers,2251,2524,225000.0,other__outside-california
+"Secondary School Teachers, Except Special and Career/Technical Education",2115,2363,56998.0,other__outside-california
+Architectural and Engineering Managers,1693,2240,164632.0,other__outside-california
+"Health Specialties Teachers, Postsecondary",2168,2204,139439.635,other__outside-california
+Graphic Designers,976,1715,93600.0,other__outside-california
+Supply Chain Managers,786,1652,130000.0,other__outside-california
+Financial Managers,1355,1537,190756.8,other__outside-california
+"Business Teachers, Postsecondary",1387,1393,138220.13,other__outside-california
+"Engineering Teachers, Postsecondary",1386,1390,99599.97,other__outside-california

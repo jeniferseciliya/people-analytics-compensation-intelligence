@@ -1,0 +1,15 @@
+name: talent_scope
+version: "1.0.0"
+config-version: 2
+
+profile: talent_scope
+model-paths: ["models"]
+test-paths: ["tests"]
+clean-targets: ["target", "logs"]
+
+models:
+  talent_scope:
+    staging:
+      +materialized: view
+    marts:
+      +materialized: table

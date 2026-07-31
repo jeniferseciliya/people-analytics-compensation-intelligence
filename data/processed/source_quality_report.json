@@ -1,0 +1,15 @@
+{
+  "source_rows": 596552,
+  "unique_cases": 594821,
+  "duplicate_case_numbers": 1731,
+  "certified_rows": 583120,
+  "salary_valid_rows": 583502,
+  "bay_area_rows": 77395,
+  "missing_worksite_state_rows": 0,
+  "unknown_wage_unit_rows": 0,
+  "below_prevailing_rows": 0,
+  "minimum_received_date": "2019-10-25",
+  "maximum_received_date": "2025-09-30",
+  "minimum_decision_date": "2024-10-01",
+  "maximum_decision_date": "2025-09-30"
+}

@@ -1,0 +1,433 @@
+employer,filings,positions,median_salary_floor,segment_key
+AMAZON.COM SERVICES LLC,15497,60096,154600.0,all-roles__united-states
+"GRANDISON MANAGEMENT, INC.",1446,57840,72363.2,all-roles__united-states
+NVIDIA CORPORATION,1892,45723,185076.0,all-roles__united-states
+MICROSOFT CORPORATION,9301,20686,170440.0,all-roles__united-states
+"ORACLE AMERICA, INC.",1265,17948,144955.0,all-roles__united-states
+INFOSYS LIMITED,5758,16326,92581.0,all-roles__united-states
+"AMAZON WEB SERVICES, INC.",3739,15924,152100.0,all-roles__united-states
+APPLE INC.,7033,14339,174462.0,all-roles__united-states
+"CISCO SYSTEMS, INC.",1246,13609,140400.0,all-roles__united-states
+GOLDMAN SACHS & CO. LLC,1339,11274,118500.0,all-roles__united-states
+COGNIZANT TECHNOLOGY SOLUTIONS US CORP,11092,11267,109782.0,all-roles__united-states
+ERNST & YOUNG U.S. LLP,10011,10011,143000.0,all-roles__united-states
+NVIDIA CORPORATION,1187,35727,194875.0,all-roles__bay-area
+APPLE INC.,4822,9343,181397.0,all-roles__bay-area
+AMAZON.COM SERVICES LLC,2317,7760,187400.0,all-roles__bay-area
+"CISCO SYSTEMS, INC.",467,6576,166962.0,all-roles__bay-area
+"PALO ALTO NETWORKS, INC.",458,5867,195381.0,all-roles__bay-area
+GOOGLE LLC,5701,5701,186000.0,all-roles__bay-area
+"META PLATFORMS, INC",3828,5199,209720.0,all-roles__bay-area
+"ORACLE AMERICA, INC.",196,3989,180960.0,all-roles__bay-area
+"SYNOPSYS, INC.",88,3848,173701.0,all-roles__bay-area
+MICROSOFT CORPORATION,993,3765,191598.0,all-roles__bay-area
+"WESTERN DIGITAL TECHNOLOGIES, INC.",185,2465,137093.0,all-roles__bay-area
+"SANDISK TECHNOLOGIES, INC.",168,2376,144664.0,all-roles__bay-area
+AMAZON.COM SERVICES LLC,604,2710,145700.0,all-roles__california-other
+APPLE INC.,652,1713,157000.0,all-roles__california-other
+"ORACLE AMERICA, INC.",105,1433,156499.0,all-roles__california-other
+"QUALCOMM TECHNOLOGIES, INC.",1358,1358,126880.0,all-roles__california-other
+INFOSYS LIMITED,210,758,90282.5,all-roles__california-other
+INTEL CORPORATION,305,648,126942.0,all-roles__california-other
+ERNST & YOUNG U.S. LLP,604,604,139604.14,all-roles__california-other
+CITY NATIONAL BANK,42,596,127020.0,all-roles__california-other
+KFORCE INC.,52,520,126942.4,all-roles__california-other
+"SERVICENOW, INC.",129,414,126880.0,all-roles__california-other
+COGNIZANT TECHNOLOGY SOLUTIONS US CORP,390,390,110011.0,all-roles__california-other
+INTUIT INC.,111,389,162831.0,all-roles__california-other
+"GRANDISON MANAGEMENT, INC.",1446,57840,72363.2,all-roles__outside-california
+AMAZON.COM SERVICES LLC,12576,49626,150987.0,all-roles__outside-california
+MICROSOFT CORPORATION,8194,16807,168000.0,all-roles__outside-california
+INFOSYS LIMITED,5303,15099,92394.0,all-roles__outside-california
+"AMAZON WEB SERVICES, INC.",3152,13851,146729.5,all-roles__outside-california
+"ORACLE AMERICA, INC.",964,12526,136413.0,all-roles__outside-california
+GOLDMAN SACHS & CO. LLC,1310,11196,117750.0,all-roles__outside-california
+COGNIZANT TECHNOLOGY SOLUTIONS US CORP,10363,10538,107640.0,all-roles__outside-california
+NVIDIA CORPORATION,640,9931,178276.5,all-roles__outside-california
+GOLDMAN SACHS SERVICES LLC,644,9548,136500.0,all-roles__outside-california
+CGI TECHNOLOGIES AND SOLUTIONS INC.,742,8910,115000.0,all-roles__outside-california
+GOLDMAN SACHS BANK USA,318,8880,124800.0,all-roles__outside-california
+AMAZON.COM SERVICES LLC,58,355,121400.0,people-talent__united-states
+"AMAZON WEB SERVICES, INC.",23,149,106560.0,people-talent__united-states
+"SYNOPSYS, INC.",2,50,135696.5,people-talent__united-states
+OPEN AVENUES FOUNDATION,39,39,61880.0,people-talent__united-states
+ERNST & YOUNG U.S. LLP,37,37,123300.06,people-talent__united-states
+BYTEDANCE INC.,27,35,133266.0,people-talent__united-states
+"ANTHROPIC, PBC",7,34,134742.0,people-talent__united-states
+"GUMGUM, INC.",2,26,220000.08,people-talent__united-states
+"WESTERN DIGITAL TECHNOLOGIES, INC.",2,26,119808.0,people-talent__united-states
+"ORACLE AMERICA, INC.",1,20,86902.0,people-talent__united-states
+WILLIS TOWERS WATSON US LLC,15,15,88000.0,people-talent__united-states
+GOLDMAN SACHS SERVICES LLC,14,14,126650.0,people-talent__united-states
+"SYNOPSYS, INC.",2,50,135696.5,people-talent__bay-area
+AMAZON.COM SERVICES LLC,10,37,152050.0,people-talent__bay-area
+"WESTERN DIGITAL TECHNOLOGIES, INC.",2,26,119808.0,people-talent__bay-area
+BYTEDANCE INC.,16,24,138633.0,people-talent__bay-area
+"ANTHROPIC, PBC",5,14,170000.0,people-talent__bay-area
+NVIDIA CORPORATION,1,10,91437.0,people-talent__bay-area
+GOOGLE LLC,6,6,199320.0,people-talent__bay-area
+OPEN AVENUES FOUNDATION,5,5,71864.0,people-talent__bay-area
+"SALESFORCE, INC.",5,5,214504.0,people-talent__bay-area
+"AMAZON WEB SERVICES, INC.",4,4,169050.0,people-talent__bay-area
+LINKEDIN CORPORATION,4,4,147598.5,people-talent__bay-area
+"AIRBNB, INC.",3,3,154000.0,people-talent__bay-area
+"GUMGUM, INC.",2,26,220000.08,people-talent__california-other
+ARTESIA SOFT INC.,11,11,57117.0,people-talent__california-other
+AMAZON.COM SERVICES LLC,2,11,106995.0,people-talent__california-other
+SOUTH BAY CIRCLE OF FRIENDS INC.,9,9,57117.0,people-talent__california-other
+CREATIVE OPTIONS PLUS INC.,4,4,57117.0,people-talent__california-other
+CHAMPION CABINETS CORPORATION,3,3,72000.0,people-talent__california-other
+OPEN AVENUES FOUNDATION,3,3,61796.8,people-talent__california-other
+QUICK USA INC,3,3,51854.0,people-talent__california-other
+AMAZON ADVERTISING LLC,2,2,120000.0,people-talent__california-other
+BYTEDANCE INC.,2,2,117500.0,people-talent__california-other
+CAINIAO SUPPLY CHAIN U.S. INC.,2,2,62681.0,people-talent__california-other
+"CJ OLIVE YOUNG USA, INC.",2,2,100000.0,people-talent__california-other
+AMAZON.COM SERVICES LLC,46,307,121400.0,people-talent__outside-california
+"AMAZON WEB SERVICES, INC.",19,145,96880.0,people-talent__outside-california
+ERNST & YOUNG U.S. LLP,37,37,123300.06,people-talent__outside-california
+OPEN AVENUES FOUNDATION,31,31,59966.399999999994,people-talent__outside-california
+"ANTHROPIC, PBC",2,20,96543.0,people-talent__outside-california
+"ORACLE AMERICA, INC.",1,20,86902.0,people-talent__outside-california
+GOLDMAN SACHS SERVICES LLC,14,14,126650.0,people-talent__outside-california
+WILLIS TOWERS WATSON US LLC,12,12,88000.0,people-talent__outside-california
+ST THERESA NURSELINK INC,2,12,117104.0,people-talent__outside-california
+THE UNIVERSITY OF TEXAS RIO GRANDE VALLEY,11,11,61400.0,people-talent__outside-california
+BANK OF CHINA,4,11,73500.0,people-talent__outside-california
+DREAM VENTURE LABS INC.,10,10,60018.4,people-talent__outside-california
+AMAZON.COM SERVICES LLC,2632,10440,139282.0,data-analytics__united-states
+MICROSOFT CORPORATION,990,2475,171500.0,data-analytics__united-states
+"AMAZON WEB SERVICES, INC.",425,1856,145600.0,data-analytics__united-states
+KFORCE INC.,168,1710,102252.8,data-analytics__united-states
+"META PLATFORMS, INC",796,1237,193000.0,data-analytics__united-states
+"CISCO SYSTEMS, INC.",100,1106,129800.0,data-analytics__united-states
+GOLDMAN SACHS & CO. LLC,151,1042,99200.0,data-analytics__united-states
+DELOITTE CONSULTING LLP,525,956,114670.0,data-analytics__united-states
+GOLDMAN SACHS SERVICES LLC,53,944,117800.0,data-analytics__united-states
+GOLDMAN SACHS BANK USA,46,937,109900.0,data-analytics__united-states
+"WAL-MART ASSOCIATES, INC.",930,930,151773.19,data-analytics__united-states
+GOOGLE LLC,634,634,175000.0,data-analytics__united-states
+"META PLATFORMS, INC",463,760,193000.0,data-analytics__bay-area
+AMAZON.COM SERVICES LLC,209,701,172600.0,data-analytics__bay-area
+MICROSOFT CORPORATION,96,591,185250.0,data-analytics__bay-area
+"CISCO SYSTEMS, INC.",39,545,145123.0,data-analytics__bay-area
+NVIDIA CORPORATION,27,411,152267.0,data-analytics__bay-area
+GOOGLE LLC,384,384,180000.0,data-analytics__bay-area
+"WAL-MART ASSOCIATES, INC.",361,361,152148.0,data-analytics__bay-area
+BYTEDANCE INC.,180,336,210768.0,data-analytics__bay-area
+TIKTOK INC.,162,317,213600.0,data-analytics__bay-area
+APPLE INC.,185,310,176535.0,data-analytics__bay-area
+"SYNOPSYS, INC.",7,270,172739.0,data-analytics__bay-area
+"WESTERN DIGITAL TECHNOLOGIES, INC.",20,260,143543.0,data-analytics__bay-area
+AMAZON.COM SERVICES LLC,84,417,120196.0,data-analytics__california-other
+KFORCE INC.,16,160,101129.6,data-analytics__california-other
+"ORACLE AMERICA, INC.",3,60,148699.0,data-analytics__california-other
+APPLE INC.,16,54,143547.0,data-analytics__california-other
+CITY NATIONAL BANK,4,52,139318.0,data-analytics__california-other
+"WAL-MART ASSOCIATES, INC.",42,42,143000.0,data-analytics__california-other
+AMGEN INC.,41,41,146928.0,data-analytics__california-other
+"AMAZON WEB SERVICES, INC.",12,39,158650.0,data-analytics__california-other
+TIKTOK INC.,14,30,144539.0,data-analytics__california-other
+ERNST & YOUNG U.S. LLP,29,29,176750.08,data-analytics__california-other
+"MIDLAND CREDIT MANAGEMENT, INC",28,28,82500.0,data-analytics__california-other
+INTUIT INC.,27,27,140000.0,data-analytics__california-other
+AMAZON.COM SERVICES LLC,2339,9322,138000.0,data-analytics__outside-california
+MICROSOFT CORPORATION,884,1874,168908.5,data-analytics__outside-california
+"AMAZON WEB SERVICES, INC.",356,1601,140000.0,data-analytics__outside-california
+KFORCE INC.,137,1400,100048.0,data-analytics__outside-california
+GOLDMAN SACHS & CO. LLC,151,1042,99200.0,data-analytics__outside-california
+GOLDMAN SACHS SERVICES LLC,53,944,117800.0,data-analytics__outside-california
+GOLDMAN SACHS BANK USA,46,937,109900.0,data-analytics__outside-california
+DELOITTE CONSULTING LLP,459,854,112800.0,data-analytics__outside-california
+"CISCO SYSTEMS, INC.",53,544,124530.0,data-analytics__outside-california
+"WAL-MART ASSOCIATES, INC.",527,527,145000.0,data-analytics__outside-california
+"AMAZON DEVELOPMENT CENTER U.S., INC.",108,507,151093.5,data-analytics__outside-california
+JPMORGAN CHASE & CO.,485,485,141800.0,data-analytics__outside-california
+AMAZON.COM SERVICES LLC,9141,33248,161900.0,software-it__united-states
+NVIDIA CORPORATION,969,23353,184000.0,software-it__united-states
+MICROSOFT CORPORATION,7266,16473,170000.0,software-it__united-states
+"ORACLE AMERICA, INC.",1061,15217,141144.0,software-it__united-states
+INFOSYS LIMITED,5053,14141,91270.4,software-it__united-states
+"AMAZON WEB SERVICES, INC.",2867,11749,152100.0,software-it__united-states
+COGNIZANT TECHNOLOGY SOLUTIONS US CORP,10835,11010,109782.0,software-it__united-states
+"CISCO SYSTEMS, INC.",880,9891,140400.0,software-it__united-states
+CGI TECHNOLOGIES AND SOLUTIONS INC.,716,8443,115000.0,software-it__united-states
+TATA CONSULTANCY SERVICES LIMITED,7725,8082,85634.0,software-it__united-states
+"AMAZON DEVELOPMENT CENTER U.S., INC.",2278,7815,148400.0,software-it__united-states
+APPLE INC.,3612,7041,178549.0,software-it__united-states
+NVIDIA CORPORATION,525,17148,199534.0,software-it__bay-area
+AMAZON.COM SERVICES LLC,1665,5377,187800.0,software-it__bay-area
+"PALO ALTO NETWORKS, INC.",383,4751,194875.0,software-it__bay-area
+"CISCO SYSTEMS, INC.",306,4696,166962.0,software-it__bay-area
+APPLE INC.,2344,4604,193024.0,software-it__bay-area
+GOOGLE LLC,4481,4481,186000.0,software-it__bay-area
+"META PLATFORMS, INC",2816,3497,207478.5,software-it__bay-area
+"ORACLE AMERICA, INC.",151,3285,178854.0,software-it__bay-area
+MICROSOFT CORPORATION,729,2907,191210.0,software-it__bay-area
+"SYNOPSYS, INC.",24,1260,173701.0,software-it__bay-area
+"AMAZON WEB SERVICES, INC.",379,1232,180000.0,software-it__bay-area
+"AMAZON DEVELOPMENT CENTER U.S., INC.",417,1171,177600.0,software-it__bay-area
+AMAZON.COM SERVICES LLC,359,1538,151700.0,software-it__california-other
+"ORACLE AMERICA, INC.",87,1187,156499.0,software-it__california-other
+APPLE INC.,351,673,157581.0,software-it__california-other
+INFOSYS LIMITED,178,638,86403.2,software-it__california-other
+"QUALCOMM TECHNOLOGIES, INC.",591,591,126880.0,software-it__california-other
+COGNIZANT TECHNOLOGY SOLUTIONS US CORP,380,380,110011.0,software-it__california-other
+"SERVICENOW, INC.",101,367,126880.0,software-it__california-other
+INTUIT INC.,52,330,163778.0,software-it__california-other
+CITY NATIONAL BANK,24,322,130891.5,software-it__california-other
+KFORCE INC.,32,320,151548.8,software-it__california-other
+"AMAZON WEB SERVICES, INC.",72,315,156261.5,software-it__california-other
+INTEL CORPORATION,101,248,146245.0,software-it__california-other
+AMAZON.COM SERVICES LLC,7117,26333,155300.0,software-it__outside-california
+MICROSOFT CORPORATION,6454,13483,167888.5,software-it__outside-california
+INFOSYS LIMITED,4650,13074,90210.0,software-it__outside-california
+"ORACLE AMERICA, INC.",823,10745,134014.0,software-it__outside-california
+COGNIZANT TECHNOLOGY SOLUTIONS US CORP,10120,10295,107640.0,software-it__outside-california
+"AMAZON WEB SERVICES, INC.",2416,10202,145252.5,software-it__outside-california
+CGI TECHNOLOGIES AND SOLUTIONS INC.,702,8429,114912.565,software-it__outside-california
+TATA CONSULTANCY SERVICES LIMITED,7199,7544,85530.0,software-it__outside-california
+"AMAZON DEVELOPMENT CENTER U.S., INC.",1810,6440,137259.0,software-it__outside-california
+NVIDIA CORPORATION,403,6164,180000.0,software-it__outside-california
+KFORCE INC.,534,5370,122969.6,software-it__outside-california
+GOLDMAN SACHS & CO. LLC,321,5066,132000.0,software-it__outside-california
+"MCKINSEY & COMPANY, INC. UNITED STATES",347,5989,192000.0,business-operations__united-states
+AMAZON.COM SERVICES LLC,992,4480,128020.0,business-operations__united-states
+INFOSYS LIMITED,588,1880,106558.0,business-operations__united-states
+MICROSOFT CORPORATION,332,728,170000.0,business-operations__united-states
+"AMAZON WEB SERVICES, INC.",122,716,153440.0,business-operations__united-states
+"BOSTON CONSULTING GROUP, INC.",467,467,190000.0,business-operations__united-states
+NVIDIA CORPORATION,28,457,184000.0,business-operations__united-states
+APPLE INC.,220,397,151100.0,business-operations__united-states
+"CISCO SYSTEMS, INC.",50,394,156936.0,business-operations__united-states
+"EXLSERVICE.COM, LLC",181,350,110000.0,business-operations__united-states
+ERNST & YOUNG U.S. LLP,340,340,174999.99,business-operations__united-states
+"PALO ALTO NETWORKS, INC.",23,335,214773.0,business-operations__united-states
+"MCKINSEY & COMPANY, INC. UNITED STATES",32,806,192000.0,business-operations__bay-area
+NVIDIA CORPORATION,21,450,152000.0,business-operations__bay-area
+"PALO ALTO NETWORKS, INC.",19,307,214773.0,business-operations__bay-area
+APPLE INC.,154,279,151200.0,business-operations__bay-area
+AMAZON.COM SERVICES LLC,69,267,160000.0,business-operations__bay-area
+"TESLA, INC.",115,209,121319.0,business-operations__bay-area
+"CISCO SYSTEMS, INC.",21,195,170100.0,business-operations__bay-area
+"GILEAD SCIENCES, INC.",16,193,166199.5,business-operations__bay-area
+INTUIT INC.,81,160,179171.0,business-operations__bay-area
+"SYNOPSYS, INC.",5,150,225856.0,business-operations__bay-area
+GOOGLE LLC,124,124,182000.0,business-operations__bay-area
+BYTEDANCE INC.,85,116,218000.0,business-operations__bay-area
+"MCKINSEY & COMPANY, INC. UNITED STATES",13,350,192000.0,business-operations__california-other
+AMAZON.COM SERVICES LLC,52,277,112720.5,business-operations__california-other
+INFOSYS LIMITED,30,118,112986.0,business-operations__california-other
+AMAZON ADVERTISING LLC,8,44,86112.0,business-operations__california-other
+KITE PHARMA INC.,6,39,110011.0,business-operations__california-other
+"GILEAD SCIENCES, INC.",4,37,90001.5,business-operations__california-other
+HYUNDAI CAPITAL AMERICA,2,36,100000.0,business-operations__california-other
+"MINISO DEPOT CA, INC.",7,34,56555.2,business-operations__california-other
+TIKTOK INC.,28,28,147300.0,business-operations__california-other
+"TESLA, INC.",5,26,81931.0,business-operations__california-other
+KILLER BROWNIE LTD.,2,26,117500.0,business-operations__california-other
+"NIAGARA BOTTLING, LLC",25,25,100000.0,business-operations__california-other
+"MCKINSEY & COMPANY, INC. UNITED STATES",302,4833,192000.0,business-operations__outside-california
+AMAZON.COM SERVICES LLC,871,3936,126610.0,business-operations__outside-california
+INFOSYS LIMITED,539,1723,103709.0,business-operations__outside-california
+MICROSOFT CORPORATION,293,689,168000.0,business-operations__outside-california
+"AMAZON WEB SERVICES, INC.",95,590,140800.0,business-operations__outside-california
+"BOSTON CONSULTING GROUP, INC.",410,410,190000.0,business-operations__outside-california
+"EXLSERVICE.COM, LLC",164,333,110000.0,business-operations__outside-california
+ERNST & YOUNG U.S. LLP,306,306,174999.99,business-operations__outside-california
+WIPRO LIMITED,110,264,91062.0,business-operations__outside-california
+DELOITTE CONSULTING LLP,120,228,128242.5,business-operations__outside-california
+"CISCO SYSTEMS, INC.",25,195,147100.0,business-operations__outside-california
+"BAIN & COMPANY, INC.",62,164,192000.0,business-operations__outside-california
+GOLDMAN SACHS & CO. LLC,748,5047,109300.0,finance-risk__united-states
+ERNST & YOUNG U.S. LLP,4449,4449,119223.0,finance-risk__united-states
+GOLDMAN SACHS BANK USA,105,3669,101000.0,finance-risk__united-states
+GOLDMAN SACHS SERVICES LLC,93,3657,85500.0,finance-risk__united-states
+AMAZON.COM SERVICES LLC,389,1750,108000.0,finance-risk__united-states
+DELOITTE TAX LLP,810,1448,85681.0,finance-risk__united-states
+DELOITTE & TOUCHE LLP,692,1200,84000.0,finance-risk__united-states
+"BLACKROCK FINANCIAL MANAGEMENT, INC.",218,747,130000.0,finance-risk__united-states
+JPMORGAN CHASE & CO.,469,469,166026.0,finance-risk__united-states
+"CITIBANK, N.A.",311,311,150000.0,finance-risk__united-states
+KPMG LLP,210,300,123432.0,finance-risk__united-states
+CITY NATIONAL BANK,14,232,111408.0,finance-risk__united-states
+ERNST & YOUNG U.S. LLP,545,545,128915.02,finance-risk__bay-area
+DELOITTE TAX LLP,104,186,101670.0,finance-risk__bay-area
+DELOITTE & TOUCHE LLP,97,171,96900.0,finance-risk__bay-area
+NVIDIA CORPORATION,10,151,157673.5,finance-risk__bay-area
+AMAZON.COM SERVICES LLC,25,124,116988.0,finance-risk__bay-area
+"SYNOPSYS, INC.",3,90,129626.0,finance-risk__bay-area
+"PALO ALTO NETWORKS, INC.",3,75,115630.0,finance-risk__bay-area
+GOLDMAN SACHS & CO. LLC,19,68,176000.0,finance-risk__bay-area
+KPMG LLP,39,57,140500.0,finance-risk__bay-area
+"SAMSUNG SEMICONDUCTOR, INC.",2,40,151184.5,finance-risk__bay-area
+CITY NATIONAL BANK,2,36,87027.0,finance-risk__bay-area
+GOOGLE LLC,35,35,171000.0,finance-risk__bay-area
+ERNST & YOUNG U.S. LLP,397,397,120199.04,finance-risk__california-other
+CITY NATIONAL BANK,12,196,113694.5,finance-risk__california-other
+DELOITTE & TOUCHE LLP,65,115,78978.0,finance-risk__california-other
+DELOITTE TAX LLP,57,103,78978.0,finance-risk__california-other
+"CLOCKTOWER GROUP, L.P.",5,53,100000.0,finance-risk__california-other
+"ORACLE AMERICA, INC.",2,40,123417.0,finance-risk__california-other
+AMAZON.COM SERVICES LLC,6,33,96450.0,finance-risk__california-other
+KPMG LLP,24,24,100500.0,finance-risk__california-other
+PACIFIC INVESTMENT MANAGEMENT COMPANY LLC,21,21,215000.0,finance-risk__california-other
+GRANT THORNTON ADVISORS LLC,16,16,100660.0,finance-risk__california-other
+MACIAS GINI & O'CONNELL LLP,16,16,98664.5,finance-risk__california-other
+COHNREZNICK ADVISORY LLC,14,14,78978.0,finance-risk__california-other
+GOLDMAN SACHS & CO. LLC,721,4971,105700.0,finance-risk__outside-california
+GOLDMAN SACHS BANK USA,105,3669,101000.0,finance-risk__outside-california
+GOLDMAN SACHS SERVICES LLC,93,3657,85500.0,finance-risk__outside-california
+ERNST & YOUNG U.S. LLP,3507,3507,116177.78,finance-risk__outside-california
+AMAZON.COM SERVICES LLC,358,1593,105500.0,finance-risk__outside-california
+DELOITTE TAX LLP,649,1159,84240.0,finance-risk__outside-california
+DELOITTE & TOUCHE LLP,530,914,83050.0,finance-risk__outside-california
+"BLACKROCK FINANCIAL MANAGEMENT, INC.",201,730,130000.0,finance-risk__outside-california
+JPMORGAN CHASE & CO.,455,455,165000.0,finance-risk__outside-california
+"CITIBANK, N.A.",308,308,150000.0,finance-risk__outside-california
+KPMG LLP,147,219,123000.0,finance-risk__outside-california
+"BOFA SECURITIES, INC.",201,201,175000.0,finance-risk__outside-california
+NVIDIA CORPORATION,597,16883,178006.0,engineering__united-states
+APPLE INC.,2246,5522,165500.0,engineering__united-states
+INTEL CORPORATION,1812,3184,123239.0,engineering__united-states
+"SYNOPSYS, INC.",75,2731,142496.0,engineering__united-states
+"TESLA, INC.",1606,2170,140640.7,engineering__united-states
+"SANDISK TECHNOLOGIES, INC.",141,1821,151091.0,engineering__united-states
+"WESTERN DIGITAL TECHNOLOGIES, INC.",142,1799,134383.0,engineering__united-states
+AMAZON.COM SERVICES LLC,385,1348,142800.0,engineering__united-states
+"QUALCOMM TECHNOLOGIES, INC.",1153,1153,139000.0,engineering__united-states
+"CISCO SYSTEMS, INC.",92,1099,144308.0,engineering__united-states
+MIRAFRA INC,65,1092,156634.0,engineering__united-states
+"AMAZON DATA SERVICES, INC",206,1034,134060.0,engineering__united-states
+NVIDIA CORPORATION,420,13563,190228.0,engineering__bay-area
+APPLE INC.,1663,3525,168583.0,engineering__bay-area
+"SANDISK TECHNOLOGIES, INC.",122,1706,149960.0,engineering__bay-area
+"WESTERN DIGITAL TECHNOLOGIES, INC.",118,1534,134800.0,engineering__bay-area
+"SYNOPSYS, INC.",26,1392,162017.5,engineering__bay-area
+"TESLA, INC.",882,1107,154000.0,engineering__bay-area
+"CISCO SYSTEMS, INC.",55,710,155520.0,engineering__bay-area
+MIRAFRA INC,39,656,160160.0,engineering__bay-area
+"APPLIED MATERIALS, INC",73,586,153062.0,engineering__bay-area
+INTEL CORPORATION,251,545,151091.0,engineering__bay-area
+GOOGLE LLC,355,355,187000.0,engineering__bay-area
+"SAMSUNG SEMICONDUCTOR, INC.",29,352,178006.0,engineering__bay-area
+APPLE INC.,208,867,143187.0,engineering__california-other
+"QUALCOMM TECHNOLOGIES, INC.",705,705,122500.0,engineering__california-other
+INTEL CORPORATION,171,367,124800.0,engineering__california-other
+"WESTERN DIGITAL TECHNOLOGIES, INC.",18,235,90376.0,engineering__california-other
+MIRAFRA INC,14,215,111440.0,engineering__california-other
+"SYNOPSYS, INC.",9,183,156428.0,engineering__california-other
+"TESLA, INC.",92,134,121500.0,engineering__california-other
+"RIVIAN AUTOMOTIVE, LLC",129,129,157560.0,engineering__california-other
+"SAMSUNG SEMICONDUCTOR, INC.",11,125,143187.0,engineering__california-other
+"SANDISK TECHNOLOGIES, INC.",14,110,160638.0,engineering__california-other
+BROADCOM CORPORATION,17,85,160638.0,engineering__california-other
+CALIFORNIA DEPARTMENT OF TRANSPORTATION,79,79,103644.0,engineering__california-other
+NVIDIA CORPORATION,159,3302,168000.0,engineering__outside-california
+INTEL CORPORATION,1390,2272,113348.5,engineering__outside-california
+"SYNOPSYS, INC.",40,1156,131498.0,engineering__outside-california
+APPLE INC.,375,1130,152800.0,engineering__outside-california
+AMAZON.COM SERVICES LLC,287,1016,135000.0,engineering__outside-california
+"TESLA, INC.",632,929,123618.01999999999,engineering__outside-california
+"AMAZON DATA SERVICES, INC",183,876,132100.0,engineering__outside-california
+"ARM, INC.",165,603,154565.0,engineering__outside-california
+MICROSOFT CORPORATION,382,580,167661.0,engineering__outside-california
+CUMMINS INC.,523,523,96000.0,engineering__outside-california
+GENERAL MOTORS,384,384,127581.08,engineering__outside-california
+"MICRON TECHNOLOGY, INC.",367,367,120915.0,engineering__outside-california
+"GRANDISON MANAGEMENT, INC.",1446,57840,72363.2,science-health__united-states
+"GILEAD SCIENCES, INC.",87,858,123885.0,science-health__united-states
+MAYO CLINIC,527,634,78199.0,science-health__united-states
+AMAZON.COM SERVICES LLC,88,439,153350.0,science-health__united-states
+"MANAGEMENT HEALTH SYSTEMS, LLC",170,430,58656.0,science-health__united-states
+"AVANT HEALTHCARE PROFESSIONALS, LLC.",136,397,70605.6,science-health__united-states
+"THE LELAND STANFORD, JR UNIVERSITY",368,368,82000.0,science-health__united-states
+WASHINGTON UNIVERSITY,338,338,67821.20000000001,science-health__united-states
+"INSIGHT GLOBAL, LLC",30,330,87474.4,science-health__united-states
+JOHNS HOPKINS UNIVERSITY,326,326,72492.5,science-health__united-states
+EMORY UNIVERSITY,323,323,72000.0,science-health__united-states
+"SPED THERAPY SERVICES, INC.",49,321,96782.4,science-health__united-states
+"GILEAD SCIENCES, INC.",76,814,132168.5,science-health__bay-area
+"THE LELAND STANFORD, JR UNIVERSITY",299,299,82000.0,science-health__bay-area
+"UNIVERSITY OF CALIFORNIA, SAN FRANCISCO",271,271,80034.0,science-health__bay-area
+"SPED THERAPY SERVICES, INC.",21,113,96782.4,science-health__bay-area
+"UNIVERSITY OF CALIFORNIA, BERKELEY",105,105,80034.0,science-health__bay-area
+THE SPHERE INSTITUTE,26,85,95000.0,science-health__bay-area
+"WESTERN DIGITAL TECHNOLOGIES, INC.",7,79,128565.0,science-health__bay-area
+LELAND STANFORD JR. UNIV/SLAC NATIONAL ACCELERATOR LAB,65,65,104083.0,science-health__bay-area
+LAWRENCE BERKELEY NATIONAL LABORATORY,63,63,93108.0,science-health__bay-area
+"LAWRENCE LIVERMORE NATIONAL SECURITY, LLC",55,55,156569.0,science-health__bay-area
+"GENENTECH, INC.",53,53,124832.0,science-health__bay-area
+KITE PHARMA INC.,5,47,96795.0,science-health__bay-area
+"UNIVERSITY OF CALIFORNIA, SAN DIEGO",208,208,79054.0,science-health__california-other
+"SPED THERAPY SERVICES, INC.",28,208,96782.4,science-health__california-other
+"UNIVERSITY OF CALIFORNIA, LOS ANGELES",129,129,78000.0,science-health__california-other
+"UNIVERSITY OF CALIFORNIA, DAVIS",110,110,78650.0,science-health__california-other
+CALIFORNIA INSTITUTE OF TECHNOLOGY,88,88,73000.0,science-health__california-other
+"PRISTINE REHAB CARE, LLC",59,81,79498.0,science-health__california-other
+CEDARS-SINAI MEDICAL CENTER,75,75,79289.0,science-health__california-other
+THE UNIVERSITY OF SOUTHERN CALIFORNIA,71,71,70886.0,science-health__california-other
+"THE LELAND STANFORD, JR UNIVERSITY",68,68,83500.0,science-health__california-other
+QUEST DIAGNOSTICS INCORPORATED,31,68,85633.6,science-health__california-other
+THE SCRIPPS RESEARCH INSTITUTE,64,64,74772.5,science-health__california-other
+"UNIVERSITY OF CALIFORNIA, IRVINE",54,54,78000.0,science-health__california-other
+"GRANDISON MANAGEMENT, INC.",1446,57840,72363.2,science-health__outside-california
+MAYO CLINIC,527,634,78199.0,science-health__outside-california
+"AVANT HEALTHCARE PROFESSIONALS, LLC.",136,397,70605.6,science-health__outside-california
+"MANAGEMENT HEALTH SYSTEMS, LLC",135,380,58656.0,science-health__outside-california
+AMAZON.COM SERVICES LLC,69,375,150300.0,science-health__outside-california
+WASHINGTON UNIVERSITY,338,338,67821.20000000001,science-health__outside-california
+"INSIGHT GLOBAL, LLC",30,330,87474.4,science-health__outside-california
+JOHNS HOPKINS UNIVERSITY,326,326,72492.5,science-health__outside-california
+EMORY UNIVERSITY,322,322,72000.0,science-health__outside-california
+UNIVERSITY OF MICHIGAN,312,312,65000.0,science-health__outside-california
+CLEVELAND CLINIC FOUNDATION,132,310,220000.0,science-health__outside-california
+"ATLAS HEALTHCARE, LLC",31,310,71656.0,science-health__outside-california
+AMAZON.COM SERVICES LLC,1812,8036,184900.0,other__united-states
+NVIDIA CORPORATION,254,4428,208125.0,other__united-states
+"ORACLE AMERICA, INC.",137,1934,199493.0,other__united-states
+DELOITTE CONSULTING LLP,1087,1664,181200.0,other__united-states
+"AMAZON WEB SERVICES, INC.",229,1174,185037.0,other__united-states
+"CISCO SYSTEMS, INC.",119,1049,144664.0,other__united-states
+"AMAZON DEVELOPMENT CENTER U.S., INC.",176,1013,190200.0,other__united-states
+"META PLATFORMS, INC",403,979,258524.0,other__united-states
+"SYNOPSYS, INC.",33,875,184068.0,other__united-states
+APPLE INC.,613,832,200400.0,other__united-states
+ERNST & YOUNG U.S. LLP,788,788,221828.1,other__united-states
+GOOGLE LLC,596,596,176000.0,other__united-states
+NVIDIA CORPORATION,182,3993,208125.0,other__bay-area
+AMAZON.COM SERVICES LLC,232,886,218573.0,other__bay-area
+"SYNOPSYS, INC.",21,636,208862.0,other__bay-area
+"ORACLE AMERICA, INC.",34,594,262061.0,other__bay-area
+APPLE INC.,441,590,216590.0,other__bay-area
+"META PLATFORMS, INC",236,524,263140.0,other__bay-area
+"CISCO SYSTEMS, INC.",44,400,169770.0,other__bay-area
+"PALO ALTO NETWORKS, INC.",30,375,215559.0,other__bay-area
+GOOGLE LLC,309,309,196000.0,other__bay-area
+"SERVICENOW, INC.",88,240,200304.0,other__bay-area
+"TESLA, INC.",197,197,160967.45,other__bay-area
+"AMAZON DEVELOPMENT CENTER U.S., INC.",36,159,203500.0,other__bay-area
+AMAZON.COM SERVICES LLC,91,406,159765.0,other__california-other
+"ORACLE AMERICA, INC.",11,144,226034.0,other__california-other
+THE UNIVERSITY OF SOUTHERN CALIFORNIA,104,104,88660.0,other__california-other
+APPLE INC.,62,104,181000.0,other__california-other
+DELOITTE CONSULTING LLP,53,79,182500.0,other__california-other
+"UNIVERSITY OF CALIFORNIA, LOS ANGELES",72,72,132500.0,other__california-other
+"UNIVERSITY OF CALIFORNIA, DAVIS",70,70,131950.0,other__california-other
+"UNIVERSITY OF CALIFORNIA, SAN DIEGO",57,57,128100.0,other__california-other
+"CALIFORNIA POLYTECHNIC STATE UNIVERSITY, SAN LUIS OBISPO",48,48,99414.0,other__california-other
+"UNIVERSITY OF CALIFORNIA, IRVINE",43,43,123263.0,other__california-other
+US ARMY DEFENSE LANGUAGE INSTITUTE FOREIGN LANGUAGE CENTER,43,43,84383.0,other__california-other
+"CISCO SYSTEMS, INC.",6,43,130499.0,other__california-other
+AMAZON.COM SERVICES LLC,1489,6744,182000.0,other__outside-california
+DELOITTE CONSULTING LLP,985,1512,180000.0,other__outside-california
+"ORACLE AMERICA, INC.",92,1196,193390.5,other__outside-california
+"AMAZON WEB SERVICES, INC.",204,1071,184900.0,other__outside-california
+"AMAZON DEVELOPMENT CENTER U.S., INC.",137,824,190100.0,other__outside-california
+ERNST & YOUNG U.S. LLP,739,739,221027.0,other__outside-california
+"CISCO SYSTEMS, INC.",69,606,132205.0,other__outside-california
+NEW YORK CITY DEPARTMENT OF EDUCATION,46,568,66733.0,other__outside-california
+SKYWEST AIRLINES,56,560,197537.6,other__outside-california
+"META PLATFORMS, INC",156,444,254192.5,other__outside-california
+NVIDIA CORPORATION,70,433,224000.0,other__outside-california
+"AMAZON DATA SERVICES, INC",75,417,147900.0,other__outside-california

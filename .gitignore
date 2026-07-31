@@ -1,0 +1,10 @@
+.DS_Store
+.playwright-cli/
+.venv/
+__pycache__/
+*.pyc
+target/
+logs/
+*.duckdb
+data/source/*
+data/raw/*

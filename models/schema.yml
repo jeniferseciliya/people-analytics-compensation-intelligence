@@ -1,0 +1,42 @@
+version: 2
+
+models:
+  - name: stg_lca_cases
+    description: Selected, typed FY2025 quarterly disclosure records before latest-case resolution.
+    columns:
+      - name: case_number
+        tests: [not_null]
+      - name: decision_date
+        tests: [not_null]
+      - name: job_family
+        tests: [not_null]
+
+  - name: fct_lca_latest
+    description: One latest FY2025 determination per LCA case number.
+    columns:
+      - name: case_number
+        tests: [not_null, unique]
+      - name: case_status
+        tests:
+          - accepted_values:
+              arguments:
+                values: ["Certified", "Certified - Withdrawn", "Denied", "Withdrawn"]
+      - name: market_region
+        tests:
+          - accepted_values:
+              arguments:
+                values: ["Bay Area", "California — Other", "Outside California"]
+
+  - name: mart_compensation_market
+    description: Certified full-time salary benchmarks by role family and market.
+    columns:
+      - name: job_family
+        tests: [not_null]
+      - name: market_region
+        tests: [not_null]
+
+  - name: mart_employer_competition
+    description: Certified position volume and median salary floor by employer market.
+    columns:
+      - name: employer_name
+        tests: [not_null]

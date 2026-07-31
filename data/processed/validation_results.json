@@ -1,0 +1,11 @@
+{
+  "source_rows": 596552,
+  "rows_in_duplicate_case_groups": 3462,
+  "latest_case_records": 594821,
+  "unique_case_numbers_after_resolution": true,
+  "decision_dates_within_fy2025": true,
+  "nonnegative_worker_positions": true,
+  "bay_area_rows_are_california": true,
+  "below_prevailing_valid_cases": 0,
+  "segment_count": 36
+}

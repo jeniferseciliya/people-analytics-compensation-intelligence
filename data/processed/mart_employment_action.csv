@@ -1,0 +1,216 @@
+employment_action,filings,positions,segment_key
+New employment,195431,455007,all-roles__united-states
+Continued employment,152660,191637,all-roles__united-states
+Amended petition,96163,121456,all-roles__united-states
+Change of employer,91374,108935,all-roles__united-states
+Change to prior employment,43590,52240,all-roles__united-states
+Concurrent employment,2171,2182,all-roles__united-states
+New employment,24862,98717,all-roles__bay-area
+Continued employment,21109,27446,all-roles__bay-area
+Change of employer,14319,19421,all-roles__bay-area
+Change to prior employment,7349,10620,all-roles__bay-area
+Amended petition,8177,10509,all-roles__bay-area
+Concurrent employment,139,139,all-roles__bay-area
+New employment,12260,19379,all-roles__california-other
+Continued employment,7953,9719,all-roles__california-other
+Amended petition,4375,5615,all-roles__california-other
+Change of employer,4628,5075,all-roles__california-other
+Change to prior employment,3221,4142,all-roles__california-other
+Concurrent employment,148,148,all-roles__california-other
+New employment,158309,336911,all-roles__outside-california
+Continued employment,123598,154472,all-roles__outside-california
+Amended petition,83611,105332,all-roles__outside-california
+Change of employer,72427,84439,all-roles__outside-california
+Change to prior employment,33020,37478,all-roles__outside-california
+Concurrent employment,1884,1895,all-roles__outside-california
+New employment,1113,1504,people-talent__united-states
+Continued employment,421,529,people-talent__united-states
+Amended petition,171,252,people-talent__united-states
+Change of employer,182,236,people-talent__united-states
+Change to prior employment,81,81,people-talent__united-states
+Concurrent employment,5,5,people-talent__united-states
+New employment,84,191,people-talent__bay-area
+Continued employment,65,65,people-talent__bay-area
+Change of employer,30,39,people-talent__bay-area
+Amended petition,19,28,people-talent__bay-area
+Change to prior employment,10,10,people-talent__bay-area
+New employment,113,146,people-talent__california-other
+Continued employment,29,29,people-talent__california-other
+Change of employer,20,20,people-talent__california-other
+Change to prior employment,7,7,people-talent__california-other
+Amended petition,5,5,people-talent__california-other
+Concurrent employment,1,1,people-talent__california-other
+New employment,916,1167,people-talent__outside-california
+Continued employment,327,435,people-talent__outside-california
+Amended petition,147,219,people-talent__outside-california
+Change of employer,132,177,people-talent__outside-california
+Change to prior employment,64,64,people-talent__outside-california
+Concurrent employment,4,4,people-talent__outside-california
+New employment,18281,30085,data-analytics__united-states
+Continued employment,11414,16212,data-analytics__united-states
+Change of employer,8111,10460,data-analytics__united-states
+Amended petition,7135,10053,data-analytics__united-states
+Change to prior employment,3718,4070,data-analytics__united-states
+Concurrent employment,103,103,data-analytics__united-states
+New employment,2332,5465,data-analytics__bay-area
+Continued employment,1738,2195,data-analytics__bay-area
+Change of employer,1455,2019,data-analytics__bay-area
+Amended petition,817,1090,data-analytics__bay-area
+Change to prior employment,509,567,data-analytics__bay-area
+Concurrent employment,15,15,data-analytics__bay-area
+New employment,1023,1399,data-analytics__california-other
+Continued employment,493,668,data-analytics__california-other
+Amended petition,332,464,data-analytics__california-other
+Change of employer,402,463,data-analytics__california-other
+Change to prior employment,183,221,data-analytics__california-other
+Concurrent employment,5,5,data-analytics__california-other
+New employment,14926,23221,data-analytics__outside-california
+Continued employment,9183,13349,data-analytics__outside-california
+Amended petition,5986,8499,data-analytics__outside-california
+Change of employer,6254,7978,data-analytics__outside-california
+Change to prior employment,3026,3282,data-analytics__outside-california
+Concurrent employment,83,83,data-analytics__outside-california
+New employment,78669,196223,software-it__united-states
+Continued employment,83662,107706,software-it__united-states
+Amended petition,64907,79703,software-it__united-states
+Change of employer,54468,64885,software-it__united-states
+Change to prior employment,24400,29549,software-it__united-states
+Concurrent employment,724,725,software-it__united-states
+New employment,12825,51713,software-it__bay-area
+Continued employment,12519,17014,software-it__bay-area
+Change of employer,8391,11561,software-it__bay-area
+Change to prior employment,4008,5984,software-it__bay-area
+Amended petition,4562,5852,software-it__bay-area
+Concurrent employment,49,49,software-it__bay-area
+New employment,3379,7195,software-it__california-other
+Continued employment,3211,4258,software-it__california-other
+Amended petition,2353,3025,software-it__california-other
+Change of employer,1903,2179,software-it__california-other
+Change to prior employment,1447,1700,software-it__california-other
+Concurrent employment,36,36,software-it__california-other
+New employment,62465,137315,software-it__outside-california
+Continued employment,67932,86434,software-it__outside-california
+Amended petition,57992,70826,software-it__outside-california
+Change of employer,44174,51145,software-it__outside-california
+Change to prior employment,18945,21865,software-it__outside-california
+Concurrent employment,639,640,software-it__outside-california
+New employment,13228,21705,business-operations__united-states
+Continued employment,5408,8179,business-operations__united-states
+Amended petition,3731,6435,business-operations__united-states
+Change of employer,3816,4628,business-operations__united-states
+Change to prior employment,1520,1770,business-operations__united-states
+Concurrent employment,80,80,business-operations__united-states
+New employment,1476,3616,business-operations__bay-area
+Continued employment,711,1045,business-operations__bay-area
+Change of employer,636,745,business-operations__bay-area
+Amended petition,398,574,business-operations__bay-area
+Change to prior employment,225,281,business-operations__bay-area
+Concurrent employment,11,11,business-operations__bay-area
+New employment,1270,1748,business-operations__california-other
+Continued employment,561,755,business-operations__california-other
+Amended petition,236,428,business-operations__california-other
+Change of employer,353,388,business-operations__california-other
+Change to prior employment,125,137,business-operations__california-other
+Concurrent employment,3,3,business-operations__california-other
+New employment,10482,16341,business-operations__outside-california
+Continued employment,4136,6379,business-operations__outside-california
+Amended petition,3097,5433,business-operations__outside-california
+Change of employer,2827,3495,business-operations__outside-california
+Change to prior employment,1170,1352,business-operations__outside-california
+Concurrent employment,66,66,business-operations__outside-california
+New employment,11929,26008,finance-risk__united-states
+Continued employment,5326,5777,finance-risk__united-states
+Amended petition,3843,4506,finance-risk__united-states
+Change of employer,2977,3558,finance-risk__united-states
+Change to prior employment,1248,1261,finance-risk__united-states
+Concurrent employment,51,51,finance-risk__united-states
+New employment,1032,1671,finance-risk__bay-area
+Continued employment,459,512,finance-risk__bay-area
+Amended petition,414,481,finance-risk__bay-area
+Change of employer,305,357,finance-risk__bay-area
+Change to prior employment,125,129,finance-risk__bay-area
+Concurrent employment,8,8,finance-risk__bay-area
+New employment,929,1268,finance-risk__california-other
+Continued employment,372,386,finance-risk__california-other
+Amended petition,314,348,finance-risk__california-other
+Change of employer,233,258,finance-risk__california-other
+Change to prior employment,93,95,finance-risk__california-other
+Concurrent employment,7,7,finance-risk__california-other
+New employment,9968,23069,finance-risk__outside-california
+Continued employment,4495,4879,finance-risk__outside-california
+Amended petition,3115,3677,finance-risk__outside-california
+Change of employer,2439,2943,finance-risk__outside-california
+Change to prior employment,1030,1037,finance-risk__outside-california
+Concurrent employment,36,36,finance-risk__outside-california
+New employment,22462,53528,engineering__united-states
+Continued employment,14472,15841,engineering__united-states
+Change of employer,8658,9912,engineering__united-states
+Change to prior employment,5797,8097,engineering__united-states
+Amended petition,5454,6016,engineering__united-states
+Concurrent employment,81,81,engineering__united-states
+New employment,3729,25232,engineering__bay-area
+Continued employment,2817,3351,engineering__bay-area
+Change of employer,1993,2707,engineering__bay-area
+Change to prior employment,1561,2642,engineering__bay-area
+Amended petition,797,838,engineering__bay-area
+Concurrent employment,8,8,engineering__bay-area
+New employment,2047,3421,engineering__california-other
+Change to prior employment,760,1337,engineering__california-other
+Continued employment,1119,1190,engineering__california-other
+Change of employer,701,706,engineering__california-other
+Amended petition,442,446,engineering__california-other
+Concurrent employment,10,10,engineering__california-other
+New employment,16686,24875,engineering__outside-california
+Continued employment,10536,11300,engineering__outside-california
+Change of employer,5964,6499,engineering__outside-california
+Amended petition,4215,4732,engineering__outside-california
+Change to prior employment,3476,4118,engineering__outside-california
+Concurrent employment,63,63,engineering__outside-california
+New employment,24846,87395,science-health__united-states
+Continued employment,12399,13356,science-health__united-states
+Change of employer,5343,5542,science-health__united-states
+Amended petition,3212,3384,science-health__united-states
+Change to prior employment,2562,2611,science-health__united-states
+Concurrent employment,673,680,science-health__united-states
+New employment,1282,2310,science-health__bay-area
+Continued employment,655,711,science-health__bay-area
+Change of employer,298,298,science-health__bay-area
+Change to prior employment,213,213,science-health__bay-area
+Amended petition,167,179,science-health__bay-area
+Concurrent employment,22,22,science-health__bay-area
+New employment,1506,1774,science-health__california-other
+Continued employment,805,933,science-health__california-other
+Change of employer,338,339,science-health__california-other
+Change to prior employment,264,264,science-health__california-other
+Amended petition,194,206,science-health__california-other
+Concurrent employment,64,64,science-health__california-other
+New employment,22058,83311,science-health__outside-california
+Continued employment,10939,11712,science-health__outside-california
+Change of employer,4707,4905,science-health__outside-california
+Amended petition,2851,2999,science-health__outside-california
+Change to prior employment,2085,2134,science-health__outside-california
+Concurrent employment,587,594,science-health__outside-california
+New employment,24903,38559,other__united-states
+Continued employment,19558,24037,other__united-states
+Amended petition,7710,11107,other__united-states
+Change of employer,7819,9714,other__united-states
+Change to prior employment,4264,4801,other__united-states
+Concurrent employment,454,457,other__united-states
+New employment,2102,8519,other__bay-area
+Continued employment,2145,2553,other__bay-area
+Change of employer,1211,1695,other__bay-area
+Amended petition,1003,1467,other__bay-area
+Change to prior employment,698,794,other__bay-area
+Concurrent employment,26,26,other__bay-area
+New employment,1993,2428,other__california-other
+Continued employment,1363,1500,other__california-other
+Change of employer,678,722,other__california-other
+Amended petition,499,693,other__california-other
+Change to prior employment,342,381,other__california-other
+Concurrent employment,22,22,other__california-other
+New employment,20808,27612,other__outside-california
+Continued employment,16050,19984,other__outside-california
+Amended petition,6208,8947,other__outside-california
+Change of employer,5930,7297,other__outside-california
+Change to prior employment,3224,3626,other__outside-california
+Concurrent employment,406,409,other__outside-california

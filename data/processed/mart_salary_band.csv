@@ -1,0 +1,217 @@
+salary_band,filings,segment_key
+< $75k,61602,all-roles__united-states
+$75–100k,121199,all-roles__united-states
+$100–125k,122596,all-roles__united-states
+$125–150k,95774,all-roles__united-states
+$150–200k,112174,all-roles__united-states
+$200k+,55890,all-roles__united-states
+< $75k,1075,all-roles__bay-area
+$75–100k,3672,all-roles__bay-area
+$100–125k,6600,all-roles__bay-area
+$125–150k,11988,all-roles__bay-area
+$150–200k,30760,all-roles__bay-area
+$200k+,20771,all-roles__bay-area
+< $75k,3721,all-roles__california-other
+$75–100k,6293,all-roles__california-other
+$100–125k,6281,all-roles__california-other
+$125–150k,5694,all-roles__california-other
+$150–200k,6665,all-roles__california-other
+$200k+,2579,all-roles__california-other
+< $75k,56806,all-roles__outside-california
+$75–100k,111234,all-roles__outside-california
+$100–125k,109715,all-roles__outside-california
+$125–150k,78092,all-roles__outside-california
+$150–200k,74749,all-roles__outside-california
+$200k+,32540,all-roles__outside-california
+< $75k,742,people-talent__united-states
+$75–100k,388,people-talent__united-states
+$100–125k,221,people-talent__united-states
+$125–150k,168,people-talent__united-states
+$150–200k,193,people-talent__united-states
+$200k+,119,people-talent__united-states
+< $75k,18,people-talent__bay-area
+$75–100k,31,people-talent__bay-area
+$100–125k,22,people-talent__bay-area
+$125–150k,40,people-talent__bay-area
+$150–200k,56,people-talent__bay-area
+$200k+,33,people-talent__bay-area
+< $75k,93,people-talent__california-other
+$75–100k,22,people-talent__california-other
+$100–125k,21,people-talent__california-other
+$125–150k,8,people-talent__california-other
+$150–200k,8,people-talent__california-other
+$200k+,9,people-talent__california-other
+< $75k,631,people-talent__outside-california
+$75–100k,335,people-talent__outside-california
+$100–125k,178,people-talent__outside-california
+$125–150k,120,people-talent__outside-california
+$150–200k,129,people-talent__outside-california
+$200k+,77,people-talent__outside-california
+< $75k,3826,data-analytics__united-states
+$75–100k,10706,data-analytics__united-states
+$100–125k,10372,data-analytics__united-states
+$125–150k,8787,data-analytics__united-states
+$150–200k,10526,data-analytics__united-states
+$200k+,3515,data-analytics__united-states
+< $75k,19,data-analytics__bay-area
+$75–100k,316,data-analytics__bay-area
+$100–125k,708,data-analytics__bay-area
+$125–150k,1393,data-analytics__bay-area
+$150–200k,2832,data-analytics__bay-area
+$200k+,1477,data-analytics__bay-area
+< $75k,297,data-analytics__california-other
+$75–100k,541,data-analytics__california-other
+$100–125k,527,data-analytics__california-other
+$125–150k,348,data-analytics__california-other
+$150–200k,461,data-analytics__california-other
+$200k+,146,data-analytics__california-other
+< $75k,3510,data-analytics__outside-california
+$75–100k,9849,data-analytics__outside-california
+$100–125k,9137,data-analytics__outside-california
+$125–150k,7046,data-analytics__outside-california
+$150–200k,7233,data-analytics__outside-california
+$200k+,1892,data-analytics__outside-california
+< $75k,9074,software-it__united-states
+$75–100k,62130,software-it__united-states
+$100–125k,78071,software-it__united-states
+$125–150k,62141,software-it__united-states
+$150–200k,69083,software-it__united-states
+$200k+,23020,software-it__united-states
+< $75k,120,software-it__bay-area
+$75–100k,698,software-it__bay-area
+$100–125k,2615,software-it__bay-area
+$125–150k,6475,software-it__bay-area
+$150–200k,19249,software-it__bay-area
+$200k+,12816,software-it__bay-area
+< $75k,350,software-it__california-other
+$75–100k,1839,software-it__california-other
+$100–125k,2501,software-it__california-other
+$125–150k,3065,software-it__california-other
+$150–200k,3645,software-it__california-other
+$200k+,736,software-it__california-other
+< $75k,8604,software-it__outside-california
+$75–100k,59593,software-it__outside-california
+$100–125k,72955,software-it__outside-california
+$125–150k,52601,software-it__outside-california
+$150–200k,46189,software-it__outside-california
+$200k+,9468,software-it__outside-california
+< $75k,5452,business-operations__united-states
+$75–100k,5624,business-operations__united-states
+$100–125k,4468,business-operations__united-states
+$125–150k,3354,business-operations__united-states
+$150–200k,4729,business-operations__united-states
+$200k+,2730,business-operations__united-states
+< $75k,172,business-operations__bay-area
+$75–100k,356,business-operations__bay-area
+$100–125k,511,business-operations__bay-area
+$125–150k,495,business-operations__bay-area
+$150–200k,1090,business-operations__bay-area
+$200k+,718,business-operations__bay-area
+< $75k,780,business-operations__california-other
+$75–100k,439,business-operations__california-other
+$100–125k,336,business-operations__california-other
+$125–150k,247,business-operations__california-other
+$150–200k,294,business-operations__california-other
+$200k+,198,business-operations__california-other
+< $75k,4500,business-operations__outside-california
+$75–100k,4829,business-operations__outside-california
+$100–125k,3621,business-operations__outside-california
+$125–150k,2612,business-operations__outside-california
+$150–200k,3345,business-operations__outside-california
+$200k+,1814,business-operations__outside-california
+< $75k,3406,finance-risk__united-states
+$75–100k,5680,finance-risk__united-states
+$100–125k,4841,finance-risk__united-states
+$125–150k,3479,finance-risk__united-states
+$150–200k,4577,finance-risk__united-states
+$200k+,2609,finance-risk__united-states
+< $75k,22,finance-risk__bay-area
+$75–100k,440,finance-risk__bay-area
+$100–125k,502,finance-risk__bay-area
+$125–150k,480,finance-risk__bay-area
+$150–200k,593,finance-risk__bay-area
+$200k+,236,finance-risk__bay-area
+< $75k,375,finance-risk__california-other
+$75–100k,602,finance-risk__california-other
+$100–125k,361,finance-risk__california-other
+$125–150k,185,finance-risk__california-other
+$150–200k,185,finance-risk__california-other
+$200k+,85,finance-risk__california-other
+< $75k,3009,finance-risk__outside-california
+$75–100k,4638,finance-risk__outside-california
+$100–125k,3978,finance-risk__outside-california
+$125–150k,2814,finance-risk__outside-california
+$150–200k,3799,finance-risk__outside-california
+$200k+,2288,finance-risk__outside-california
+< $75k,5949,engineering__united-states
+$75–100k,15619,engineering__united-states
+$100–125k,13650,engineering__united-states
+$125–150k,9150,engineering__united-states
+$150–200k,9173,engineering__united-states
+$200k+,2378,engineering__united-states
+< $75k,72,engineering__bay-area
+$75–100k,636,engineering__bay-area
+$100–125k,1280,engineering__bay-area
+$125–150k,2147,engineering__bay-area
+$150–200k,4863,engineering__bay-area
+$200k+,1787,engineering__bay-area
+< $75k,263,engineering__california-other
+$75–100k,1009,engineering__california-other
+$100–125k,1507,engineering__california-other
+$125–150k,1080,engineering__california-other
+$150–200k,933,engineering__california-other
+$200k+,133,engineering__california-other
+< $75k,5614,engineering__outside-california
+$75–100k,13974,engineering__outside-california
+$100–125k,10863,engineering__outside-california
+$125–150k,5923,engineering__outside-california
+$150–200k,3377,engineering__outside-california
+$200k+,458,engineering__outside-california
+< $75k,16649,science-health__united-states
+$75–100k,12420,science-health__united-states
+$100–125k,4519,science-health__united-states
+$125–150k,2433,science-health__united-states
+$150–200k,2514,science-health__united-states
+$200k+,8607,science-health__united-states
+< $75k,278,science-health__bay-area
+$75–100k,819,science-health__bay-area
+$100–125k,565,science-health__bay-area
+$125–150k,396,science-health__bay-area
+$150–200k,358,science-health__bay-area
+$200k+,137,science-health__bay-area
+< $75k,679,science-health__california-other
+$75–100k,1053,science-health__california-other
+$100–125k,381,science-health__california-other
+$125–150k,229,science-health__california-other
+$150–200k,235,science-health__california-other
+$200k+,447,science-health__california-other
+< $75k,15692,science-health__outside-california
+$75–100k,10548,science-health__outside-california
+$100–125k,3573,science-health__outside-california
+$125–150k,1808,science-health__outside-california
+$150–200k,1921,science-health__outside-california
+$200k+,8023,science-health__outside-california
+< $75k,16504,other__united-states
+$75–100k,8632,other__united-states
+$100–125k,6454,other__united-states
+$125–150k,6262,other__united-states
+$150–200k,11379,other__united-states
+$200k+,12912,other__united-states
+< $75k,374,other__bay-area
+$75–100k,376,other__bay-area
+$100–125k,397,other__bay-area
+$125–150k,562,other__bay-area
+$150–200k,1719,other__bay-area
+$200k+,3567,other__bay-area
+< $75k,884,other__california-other
+$75–100k,788,other__california-other
+$100–125k,647,other__california-other
+$125–150k,532,other__california-other
+$150–200k,904,other__california-other
+$200k+,825,other__california-other
+< $75k,15246,other__outside-california
+$75–100k,7468,other__outside-california
+$100–125k,5410,other__outside-california
+$125–150k,5168,other__outside-california
+$150–200k,8756,other__outside-california
+$200k+,8520,other__outside-california

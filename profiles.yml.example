@@ -1,0 +1,7 @@
+talent_scope:
+  target: dev
+  outputs:
+    dev:
+      type: duckdb
+      path: data/processed/talent_scope_dbt.duckdb
+      threads: 4
